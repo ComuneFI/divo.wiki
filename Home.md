@@ -2,7 +2,7 @@
 
 > ⚠️ **WORK IN PROGRESS** ⚠️
 
-- [Documentazione](./Documentazione)
+- [Documentazione](./Manuale-di-utilizzo)
 - [Architettura Database](./Architettura-database)
 - [Metodi di integrazione](./Metodi-di-integrazione)
 - [Tracciati CSV](./Tracciati-CSV)
