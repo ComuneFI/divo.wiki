@@ -1,5 +1,5 @@
-![](.//media/image1.png){width="2.1770833333333335in"
-height="1.0833333333333333in"}
+<img src=".//media/image1.png" alt="Logo"
+	title="Logo" width="150" height="100" />
 
 **DIVO**
 
@@ -621,7 +621,3 @@ attende un valore fisso che sarà sempre 'extended'.
   **Versione**   **Autore**          **Contenuto**
   -------------- ------------------- ------------------------------
   1.0            Comune di Firenze   Prima versione del documento
-                                     
-                                     
-                                     
-                                     
