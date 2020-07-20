@@ -1,4 +1,4 @@
-![](media/image1.png)
+![](media/logo.png)
 
 
 
@@ -26,7 +26,7 @@ Il seguente documento ha lo scopo di illustrare le tabelle di maggiore interesse
 **Tabelle di configurazione Eventi**
 Gli Eventi elettorali vengono caricati sul sistema DIVO recuperandoli dai servizi di integrazione messi a disposizione da Regione Toscana per la fase pre-elettorale.
 Gli Eventi sono registrati sul sistema nelle seguenti tabelle:
-![](media/image2.png)
+![](media/ArchitetturaDB2.png)
 |               |                                                                                                                                                                                |
 |---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**Tabella**    |**Descrizione**                                                                                                                                                                 |
@@ -34,7 +34,7 @@ Gli Eventi sono registrati sul sistema nelle seguenti tabelle:
 |**Entexevento**|Gestisce l’associazione tra l’Ente e gli Eventi caricati                                                                                                                        |
 |**Evento**     |Raccoglie al suo interno le informazioni relative agli Eventi, in particolare i dati di interesse per le successive comunicazioni sono: codice, descrizione e data dello stesso.|
 
- 
+
 ****
 **Dettagli Tabella: Ente**
 |                 |                |                                                                                                                                                                                                                                                                                                                                                                                                                 |
@@ -71,9 +71,9 @@ Gli Eventi sono registrati sul sistema nelle seguenti tabelle:
 
 ****
 **Tabelle anagrafiche candidati e liste**
-Le tabelle anagrafiche contengono al loro interno le informazioni anagrafiche presenti sul sistema sorgente. 
+Le tabelle anagrafiche contengono al loro interno le informazioni anagrafiche presenti sul sistema sorgente.
 Tali tabelle vengono utilizzate per la configurazione dei dati tramite l’apposita funzionalità presente sul sistema al fine di indicare l’associazione tra i dati della sorgente (id_source) ed i dati del sistema di destinazione (id_target).
-![](media/image3.png)
+![](media/ArchitetturaDB3.png)
 |                        |                                                              |
 |------------------------|--------------------------------------------------------------|
 |**Tabella**             |**Descrizione**                                               |
@@ -81,7 +81,7 @@ Tali tabelle vengono utilizzate per la configurazione dei dati tramite l’appos
 |**Rxliste**             |Raccoglie i dati relativi alle liste                          |
 |**Rxcandidatisecondari**|Raccoglie i dati relativi ai candidati che appoggiano le liste|
 
- 
+
 **Dettagli Tabella: Candidati principali [Nome tabella: rxcandidati]**
 |              |                |                                                                                                                        |
 |--------------|----------------|------------------------------------------------------------------------------------------------------------------------|
@@ -127,7 +127,7 @@ Tali tabelle vengono utilizzate per la configurazione dei dati tramite l’appos
 Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a loro volta sono costituite da molteplici sezioni.
 ****
 ****
-![](media/image4.png)
+![](media/ArchitetturaDB4.png)
 
 |                  |                                                                                                                                                                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -164,7 +164,7 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 ****
 **Tabelle gestione affluenze**
 ****
-![](media/image5.png)
+![](media/ArchitetturaDB5.png)
 
 |                |                                                                |
 |----------------|----------------------------------------------------------------|
@@ -209,7 +209,7 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 
 **Tabella gestione scrutinio**
 ****
-![](media/image6.png)
+![](media/ArchitetturaDB6.png)
 
 |                       |                                                                              |
 |-----------------------|------------------------------------------------------------------------------|
@@ -314,6 +314,3 @@ In ogni tabella è presente un campo aggiuntivo denominato discr, che attende un
 
 
 ****
-
-
-
