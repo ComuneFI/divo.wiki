@@ -1,5 +1,4 @@
-![](media/logo.png)
-
+<img src="https://github.com/ComuneFI/divo/wiki/media/logo.png" width="200">
 
 
 # DIVO
