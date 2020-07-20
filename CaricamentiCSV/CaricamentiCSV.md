@@ -18,7 +18,7 @@ Per caricare i dati all'interno di DIVO, utilizzando i tracciati CSV
 estratti dai software sorgenti, accedere alla sezione dedicata cliccando
 sulla voce Carica Dati, presente nel menu "Dati applicativo sorgente"
 
-![](.//media/ArchitetturaDB2.png){width="6.84375in" height="2.48125in"}
+![](.//media/CaricamentiCSV2.png){width="6.84375in" height="2.48125in"}
 
 Comparirà l'elenco degli eventi attivi per il comune, selezionare
 l'evento di interesse cliccando sulla voce CARICA DATI.
@@ -29,7 +29,7 @@ associare all'ente. Essendo le anagrafiche dei candidati e delle liste,
 associate all'Ente e non ai singoli eventi, il file da caricare è unico
 per tutti gli eventi.
 
-![](.//media/ArchitetturaDB3.png){width="6.21875in"
+![](.//media/CaricamentiCSV3.png){width="6.21875in"
 height="2.7597222222222224in"}
 
 **Per il caricamento dei file, assicurarsi che i tracciati abbiano i
@@ -45,7 +45,7 @@ assegna in automatico la data e ora di caricamento dei dati.**
 
 Il sistema mostra i dati relativi i candidati principali:
 
-![](.//media/ArchitetturaDB4.png){width="6.142361111111111in"
+![](.//media/CaricamentiCSV4.png){width="6.142361111111111in"
 height="3.2111111111111112in"}
 
 Per caricare il file e necessario selezionarlo tramite la funzionalità
@@ -72,7 +72,7 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni
 
 Il sistema mostra i dati relativi alle liste:
 
-![](.//media/ArchitetturaDB5.png){width="6.227777777777778in"
+![](.//media/CaricamentiCSV5.png){width="6.227777777777778in"
 height="3.2930555555555556in"}
 
 Per caricare il file e necessario selezionarlo tramite la funzionalità
@@ -100,7 +100,7 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni
 
 Il sistema mostra i dati relativi ai candidati che appoggiano le liste:
 
-![](.//media/ArchitetturaDB6.png){width="6.3284722222222225in"
+![](.//media/CaricamentiCSV6.png){width="6.3284722222222225in"
 height="3.0861111111111112in"}
 
 Per caricare il file e necessario selezionarlo tramite la funzionalità
