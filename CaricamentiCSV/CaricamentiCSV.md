@@ -1,4 +1,4 @@
-![](media/image1.png)
+![](media/CaricamentiCSV1.png)
 
 
 
@@ -22,21 +22,21 @@
 
 
 Per caricare i dati all’interno di DIVO, utilizzando i tracciati CSV estratti dai software sorgenti, accedere alla sezione dedicata cliccando sulla voce Carica Dati, presente nel menu “Dati applicativo sorgente”
-![](media/image2.png)
+![](media/CaricamentiCSV2.png)
 Comparirà l’elenco degli eventi attivi per il comune, selezionare l’evento di interesse cliccando sulla voce CARICA DATI.
 Dalla schermata è possibile inserire le informazioni riguardanti il candidato principale le liste e i candidati che appoggiano le liste, da associare all’ente. Essendo le anagrafiche dei candidati e delle liste, associate all’Ente e non ai singoli eventi, il file da caricare è unico per tutti gli eventi.
-![](media/image3.png)
+![](media/CaricamentiCSV3.png)
 **Per il caricamento dei file, assicurarsi che i tracciati abbiano i nomi delle colonne uguali a quelli definiti nel documento e che i dati siano separati da apposito carattere separatore “;”**
 **Ove prevista la colonna Timestamp inserire la data e ora del dato, il valore del Timestamp viene utilizzato per discriminare i dati variati rispetto all’ultimo invio. Se il dato non viene specificato il sistema assegna in automatico la data e ora di caricamento dei dati.**
 **Carica Candidato Presidente**
 Il sistema mostra i dati relativi i candidati principali:
-![](media/image4.png)
+![](media/CaricamentiCSV4.png)
 Per caricare il file e necessario selezionarlo tramite la funzionalità Scegli File e successivamente cliccare sul pulsante “Upload CSV e Salva”
 Per ogni candidato vengono esplicitati i seguenti dati:
     * Nome: Nome del candidato;
     *     Cognome: Cognome del candidato;
     *     IdSource: Id del candidato all’interno del software sorgente
-    
+
 Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
     * Avere i campi Nome, Cognome, IdSource separati dal carattere “;”
     * L’idSource  NON deve ripetersi più di una volta all’interno del file essendo il dato utilizzato per riferire in modo univoco il candidato presidente nei successivi caricamenti
@@ -45,25 +45,25 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
 
 **Carica Liste**
 Il sistema mostra i dati relativi alle liste:
-![](media/image5.png)
+![](media/CaricamentiCSV5.png)
 
 Per caricare il file e necessario selezionarlo tramite la funzionalità Scegli File e successivamente cliccare sul pulsante “Upload CSV e Salva”
 Per ogni lista vengono esplicitati i seguenti dati:
     *     ListaDesc: Descrizione della lista (es. POPOLO TOSCANO);
     *     NomeCand: Cognome del candidato presidente della lista;
     *     IdSource: Id della lista all’interno del software sorgente
-    
+
 Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
     * Avere i campi ListaDesc, NomeCand, IdSource separati dal carattere “;”
     * L’idSource  NON deve ripetersi più di una volta all’interno del file essendo il dato utilizzato per riferire in modo univoco la lista nei successivi caricamenti
-    
+
 
 
 
 **Carica Candidati Liste**
 Il sistema mostra i dati relativi ai candidati che appoggiano le liste:
 ****
-![](media/image6.png)
+![](media/CaricamentiCSV6.png)
 
 Per caricare il file e necessario selezionarlo tramite la funzionalità Scegli File e successivamente cliccare sul pulsante “Upload CSV e Salva”
 Per ogni candidato vengono esplicitati i seguenti dati:
@@ -79,11 +79,11 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
 
 **Carica Sezioni**
 Prima di poter inserire i dati relativi alle affluenze e agli scrutini è necessario inserire le sezioni coinvolte.
-![](media/image7.png)
+![](media/CaricamentiCSV7.png)
 Per caricare il file e necessario selezionarlo tramite la funzionalità Scegli File e successivamente cliccare sul pulsante “Upload CSV e Salva”
-![](media/image8.png)
+![](media/CaricamentiCSV8.png)
 Dopo il caricamento viene mostrato l’elenco delle sezioni presenti sul sistema.
-![](media/image9.png)
+![](media/CaricamentiCSV9.png)
 
 Per ogni sezione vengono esplicitati i seguenti dati:
     * Evento_id: Identificativo DIVO dell’Evento scelto per il caricamento;
@@ -93,7 +93,7 @@ Per ogni sezione vengono esplicitati i seguenti dati:
     * Rxsezione_id: Identificativo DIVO della sezione
     * Numero: Numero della sezione (es. 1,2,...) - DATO PRESENTE SU FILE CSV
     * Descrizione: Breve descrizione della sezione (es. Sezione 1, Sezione 2,....) - DATO PRESENTE SU FILE CSV
-  
+
   Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
     * Avere i campi Numero e Descrizione separati dal carattere “;”
     * Il Numero di una sezione NON deve ripetersi più di una volta all’interno del file essendo il dato utilizzato per riferire in modo univoco la sezione nei successivi caricamenti
@@ -105,7 +105,7 @@ Per ogni sezione vengono esplicitati i seguenti dati:
 Dalla pagina di caricamento è possibile vedere i dati presenti, scaricare il tracciato e caricare il file compilato.
 ****
 
-![](media/image10.png)
+![](media/CaricamentiCSV10.png)
 Per distinguere le diverse affluenze è necessario inserire nel file da caricare, l’informazione dell’id in DIVO di tale comunicazione (il dato Confxcandidato_id).
 Il tracciato delle affluenze prevede i seguenti dati:
     * Sezione: numero sezione
@@ -124,18 +124,18 @@ Il tracciato delle affluenze prevede i seguenti dati:
     * Numero: Numero della sezione
     * Descrizione: Breve descrizione della sezione
     * comunicazione_desc: Descrizione della comunicazione
-  
+
 Il caricamento di un nuovo file di affluenze prevede venga invalidato il pregresso (off = true) il quale verrà più considerato dato non valido.
 Oltre al caricamento massivo le affluenze possono essere modificate per la singola sezione, selezionando la sezione di interesse dalla tendina e cliccando sulla voce MODIFICA DATI
-![](media/image11.png)
+![](media/CaricamentiCSV11.png)
 A quel punto viene mostrata una maschera per l’inserimento dei dati e il consolidamento degli stessi.
-![](media/image12.png)
+![](media/CaricamentiCSV12.png)
 Il caricamento della singola sezione comporta che venga invalidato il pregresso associato alla sezione coinvolta.
 
 **Carica Scrutini**
 Prima di poter procedere con il caricamento dei relativi scrutini, è necessario aver configurato i dati.
 Infatti se tale operazione non è stata eseguita correttamente, le sezioni di caricamento scrutini risultano disabilitate e viene mostrato un messaggio di avviso.
-![](media/image13.png)
+![](media/CaricamentiCSV13.png)
 
 **Carica Scrutinio Candidato Principale**
 **Dalla pagina di caricamento dello scrutinio del candidato principale è possibile effettuare operazioni di Download e di Upload di file CSV.**
@@ -147,7 +147,7 @@ Infatti se tale operazione non è stata eseguita correttamente, le sezioni di ca
       ****
                       ****
   ****
-![](media/image14.png)
+![](media/CaricamentiCSV14.png)
 Il report è costituito dai seguenti dati:
     *     Evento: Descrizione evento elettorale
     *     Circoscrizione: Descrizione circoscrizione
@@ -155,7 +155,7 @@ Il report è costituito dai seguenti dati:
     *     Id Candidato: Id del candidato all’interno del software sorgente
     *     Nome: Nome del candidato
     *     Cognome: Cognome del candidato
-    *     Posizione: Posizione del candidato 
+    *     Posizione: Posizione del candidato
     *     Voti: Voti ricevuti dal candidato
     *     Timestamp: Data e ora del dato
 
@@ -167,7 +167,7 @@ Essere costituito dalle seguenti colonne separate da “;”
     *     Cognome: Cognome del candidato
     *     Voti: Voti ricevuti dal candidato
     *     Timestamp: Data e ora del dato
-Nel caso di informazioni riguardanti i voti nulli il Cognome deve avere i seguenti valori: 
+Nel caso di informazioni riguardanti i voti nulli il Cognome deve avere i seguenti valori:
     * __BIANCHE__  (schede bianche)
     *  __CONTESTATE__ (schede contestate)
     *  __NULLE__  (schede nulle)
@@ -183,13 +183,13 @@ Nel caso di informazioni riguardanti i voti nulli il Cognome deve avere i seguen
     *     **Upload File**
         *         **Template: File CSV compilato per il caricamento**
 ****
-![](media/image15.png)
+![](media/CaricamentiCSV15.png)
 Il report è costituito dai seguenti dati:
     *     Evento: Descrizione evento elettorale
     *     Circoscrizione: Descrizione circoscrizione
     *     Sezione: Numero della sezione
     *     Id Lista: Id della lista all’interno del software sorgente
-    *     Lista Preferenze: Descrizione della lista 
+    *     Lista Preferenze: Descrizione della lista
     *     Voti: Voti ricevuti dalla lista
     *     Timestamp: Data e ora del dato
 
@@ -197,10 +197,10 @@ Al fine del corretto inserimento sul DB, il tracciato dello scrutinio delle list
 Essere costituito dalle seguenti colonne separate da “;”
     *     Sezione: Numero della sezione
     *     Id Lista: Id della lista all’interno del software sorgente
-    *     Lista Preferenze: Descrizione della lista 
+    *     Lista Preferenze: Descrizione della lista
     *     Voti: Voti ricevuti dalla lista
     *     Timestamp: Data e ora del dato
-  
+
   Nel caso in cui il timestamp non fosse presente, il sistema assegna in automatico il timestamp dell’istante di caricamento.
 
 **Carica Scrutinio Preferenze di Lista**
@@ -211,17 +211,17 @@ Essere costituito dalle seguenti colonne separate da “;”
     *     **Upload File**
         *         **Template: File CSV compilato per il caricamento**
 
-  ![](media/image16.png)
+  ![](media/CaricamentiCSV16.png)
 Il report è costituito dai seguenti dati:
     *     Evento: Descrizione evento elettorale
     *     Circoscrizione: Descrizione circoscrizione
     *     Sezione: Numero della sezione
-    *     Lista Preferenze: Descrizione della lista 
+    *     Lista Preferenze: Descrizione della lista
     *     Id Candidato: Id del candidato all’interno del software sorgente
     *     Nome: Nome del candidato all’interno del software sorgente
     *     Cognome: Cognome del candidato all’interno del software sorgente
     *     Voti: Voti ricevuti dal candidato
-    *     Timestamp: Data e ora del dato 
+    *     Timestamp: Data e ora del dato
 
 Al fine del corretto inserimento sul DB, il tracciato dello scrutinio delle liste **DEVE**:
 Essere costituito dalle seguenti colonne separate da “;”
@@ -236,7 +236,7 @@ Essere costituito dalle seguenti colonne separate da “;”
 
 **Modifica singola sezione**
 Nel caso in cui si rendesse necessario inserire un dato tra affluenze e scrutini per una singola sezione è sufficiente, all’interno della relativa sezione di caricamento, selezionare la sezione di interesse e cliccare sulla voce MODIFICA DATI.
-![](media/image17.png)
+![](media/CaricamentiCSV17.png)
 Inserire i dati da inserire e/o aggiornare e cliccare su Salva. I dati deselezionati o vuoti non vengono salvati.
 In questo caso la data e ora associata all’acquisizione del dato risulta essere quella di salvataggio della stessa.
 
@@ -250,5 +250,3 @@ In questo caso la data e ora associata all’acquisizione del dato risulta esser
 |            |                 |                            |
 |            |                 |                            |
 |            |                 |                            |
-
-  
