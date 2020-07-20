@@ -1,6 +1,4 @@
-![](.//media/image1.png){width="2.1770833333333335in"
-height="1.0833333333333333in"}
-
+![](.//media/logo.png)
 **DIVO**
 
 **Data Integration VOtes**
@@ -20,7 +18,7 @@ Per caricare i dati all'interno di DIVO, utilizzando i tracciati CSV
 estratti dai software sorgenti, accedere alla sezione dedicata cliccando
 sulla voce Carica Dati, presente nel menu "Dati applicativo sorgente"
 
-![](.//media/image2.png){width="6.84375in" height="2.48125in"}
+![](.//media/ArchitetturaDB2.png){width="6.84375in" height="2.48125in"}
 
 Comparirà l'elenco degli eventi attivi per il comune, selezionare
 l'evento di interesse cliccando sulla voce CARICA DATI.
@@ -31,7 +29,7 @@ associare all'ente. Essendo le anagrafiche dei candidati e delle liste,
 associate all'Ente e non ai singoli eventi, il file da caricare è unico
 per tutti gli eventi.
 
-![](.//media/image3.png){width="6.21875in"
+![](.//media/ArchitetturaDB3.png){width="6.21875in"
 height="2.7597222222222224in"}
 
 **Per il caricamento dei file, assicurarsi che i tracciati abbiano i
@@ -47,7 +45,7 @@ assegna in automatico la data e ora di caricamento dei dati.**
 
 Il sistema mostra i dati relativi i candidati principali:
 
-![](.//media/image4.png){width="6.142361111111111in"
+![](.//media/ArchitetturaDB4.png){width="6.142361111111111in"
 height="3.2111111111111112in"}
 
 Per caricare il file e necessario selezionarlo tramite la funzionalità
@@ -74,7 +72,7 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni
 
 Il sistema mostra i dati relativi alle liste:
 
-![](.//media/image5.png){width="6.227777777777778in"
+![](.//media/ArchitetturaDB5.png){width="6.227777777777778in"
 height="3.2930555555555556in"}
 
 Per caricare il file e necessario selezionarlo tramite la funzionalità
@@ -102,7 +100,7 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni
 
 Il sistema mostra i dati relativi ai candidati che appoggiano le liste:
 
-![](.//media/image6.png){width="6.3284722222222225in"
+![](.//media/ArchitetturaDB6.png){width="6.3284722222222225in"
 height="3.0861111111111112in"}
 
 Per caricare il file e necessario selezionarlo tramite la funzionalità
@@ -133,19 +131,19 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni
 Prima di poter inserire i dati relativi alle affluenze e agli scrutini è
 necessario inserire le sezioni coinvolte.
 
-![](.//media/image7.png){width="6.34375in"
+![](.//media/Architettura7.png){width="6.34375in"
 height="1.4805555555555556in"}
 
 Per caricare il file e necessario selezionarlo tramite la funzionalità
 Scegli File e successivamente cliccare sul pulsante "Upload CSV e Salva"
 
-![](.//media/image8.png){width="4.78125in"
+![](.//media/Architettura8.png){width="4.78125in"
 height="2.1770833333333335in"}
 
 Dopo il caricamento viene mostrato l'elenco delle sezioni presenti sul
 sistema.
 
-![](.//media/image9.png){width="5.911111111111111in" height="2.60625in"}
+![](.//media/Architettura9.png){width="5.911111111111111in" height="2.60625in"}
 
 Per ogni sezione vengono esplicitati i seguenti dati:
 
@@ -197,7 +195,7 @@ Per ogni sezione vengono esplicitati i seguenti dati:
 Dalla pagina di caricamento è possibile vedere i dati presenti,
 scaricare il tracciato e caricare il file compilato.
 
-![](.//media/image10.png){width="6.002777777777778in"
+![](.//media/Architettura10.png){width="6.002777777777778in"
 height="1.6666666666666667in"}
 
 Per distinguere le diverse affluenze è necessario inserire nel file da
@@ -253,13 +251,13 @@ Oltre al caricamento massivo le affluenze possono essere modificate per
 la singola sezione, selezionando la sezione di interesse dalla tendina e
 cliccando sulla voce MODIFICA DATI
 
-![](.//media/image11.png){width="3.7840277777777778in"
+![](.//media/Architettura11.png){width="3.7840277777777778in"
 height="1.6270833333333334in"}
 
 A quel punto viene mostrata una maschera per l'inserimento dei dati e il
 consolidamento degli stessi.
 
-![](.//media/image12.png){width="4.822916666666667in"
+![](.//media/Architettura12.png){width="4.822916666666667in"
 height="1.3645833333333333in"}
 
 Il caricamento della singola sezione comporta che venga invalidato il
@@ -274,7 +272,7 @@ Infatti se tale operazione non è stata eseguita correttamente, le
 sezioni di caricamento scrutini risultano disabilitate e viene mostrato
 un messaggio di avviso.
 
-![](.//media/image13.png){width="6.09375in"
+![](.//media/Architettura13.png){width="6.09375in"
 height="3.3152777777777778in"}
 
 **Carica Scrutinio Candidato Principale**
@@ -292,7 +290,7 @@ possibile effettuare operazioni di Download e di Upload di file CSV.
 
     -   Template: File CSV compilato per il caricamento
 
-![](.//media/image14.png){width="6.46875in"
+![](.//media/Architettura14.png){width="6.46875in"
 height="2.9298611111111112in"}
 
 Il report è costituito dai seguenti dati:
@@ -361,7 +359,7 @@ effettuare operazioni di Download e di Upload di file CSV.
 
     -   Template: File CSV compilato per il caricamento
 
-![](.//media/image15.png){width="4.791666666666667in"
+![](.//media/Architettura15.png){width="4.791666666666667in"
 height="2.09375in"}
 
 Il report è costituito dai seguenti dati:
@@ -414,7 +412,7 @@ file CSV.
 
     -   Template: File CSV compilato per il caricamento
 
-> ![](.//media/image16.png){width="4.760416666666667in"
+> ![](.//media/Architettura16.png){width="4.760416666666667in"
 > height="2.0729166666666665in"}
 
 Il report è costituito dai seguenti dati:
@@ -463,7 +461,7 @@ scrutini per una singola sezione è sufficiente, all'interno della
 relativa sezione di caricamento, selezionare la sezione di interesse e
 cliccare sulla voce MODIFICA DATI.
 
-![](.//media/image17.png){width="2.936111111111111in"
+![](.//media/Architettura17.png){width="2.936111111111111in"
 height="1.71875in"}
 
 Inserire i dati da inserire e/o aggiornare e cliccare su Salva. I dati
@@ -477,7 +475,3 @@ essere quella di salvataggio della stessa.
   **Versione**   **Autore**          **Contenuto**
   -------------- ------------------- ------------------------------
   1.0            Comune di Firenze   Prima versione del documento
-                                     
-                                     
-                                     
-                                     
