@@ -2,27 +2,17 @@
 
 
 
-****
-**DIVO**
-Data Integration VOtes
+# DIVO
+## Data Integration Votes
+|||
+|----|----|
+|Titolo documento| Struttura tracciati CSV|
+|Applicazione| DIVO|
+|Data| 2020/07/07|
+|Versione| 1.0|
+|Team| DSI - Direzione Sistemi Informativi, PO Sviluppo Progetti Aziendali|
 
-
-
-
-
-****
-
-
-
-**Titolo documento:**** Struttura tracciati CSV**
-**Applicazione: **DIVO
-**Data: **2020/07/07
-**Versione: **1.0
-**Team**: DSI - Direzione Sistemi Informativi, PO Sviluppo Progetti Aziendali
-
-****
-****
-**Tracciati CSV per caricamenti riguardanti ****TUTTE LE SEZIONI**
+### Tracciati CSV per caricamenti riguardanti ***TUTTE LE SEZIONI***
 Di seguito viene esplicitata la sintassi dei tracciati CSV che è possibile caricare all’interno del sistema.
 Tutti i template sono disponibili nelle rispettive sezioni della funzionalità *“Carica Dati”.*
 *I tracciati riguardano un singolo Evento elettorale, il quale deve essere selezionato prima del caricamento.*
@@ -41,25 +31,9 @@ Tutti i template sono disponibili nelle rispettive sezioni della funzionalità *
 |**Scrutinio Liste******               |Sezione;Id Lista;Voti;Timestamp******                                |    * ***Sezione: numero della sezione ***    * ***Id Lista: identificativo della lista all’interno del software sorgente***  ******                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |***Invalida tutti voti associati alle liste per la lista di sezioni presenti nel file*********                                                                                 |
 |**Scrutinio Preferenze di lista****** |Sezione;Id Lista Preferenze;Id Candidato;Voti;Timestamp              |    * ***Sezione: numero della sezione ***    * ***Id Lista Preferenze: identificativo della lista all’interno del software sorgente***    * ***Id Candidato: ***identificativo del candidato all’interno del software sorgente                                                                                                                                                                                                                                                                                                                                                                                       |***Invalida tutti voti associati ai candidati che appoggiano le liste dell’evento selezionato*********                                                                         |
 
-****
-****
-****
-****
-****
-
-****
-****
-****
-**Versioni del Documento**
+#### Versioni del Documento
 |            |                     |                                |
 |------------|---------------------|--------------------------------|
 |**Versione**|**Autore**           |**Contenuto**                   |
 |**1.0**     |**Comune di Firenze**|**Prima versione del documento**|
-|****        |****                 |****                            |
-|****        |****                 |****                            |
-|****        |****                 |****                            |
-|****        |****                 |****                            |
 
-****
-****
-****
