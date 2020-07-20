@@ -1,4 +1,4 @@
-<img src=".//media/image1.png" alt="Logo"
+<img src="./media/image1.png" alt="Logo"
 	title="Logo" width="150" height="100" />
 
 **DIVO**
