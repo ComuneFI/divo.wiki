@@ -2,4 +2,4 @@
 
 > ⚠️ **WORK IN PROGRESS** ⚠️
 
-- [Architettura Database](ArchitetturaDB/ArchitetturaDB.md)
+- [Architettura Database](./ArchitetturaDB)
