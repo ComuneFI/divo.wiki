@@ -131,19 +131,19 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni
 Prima di poter inserire i dati relativi alle affluenze e agli scrutini è
 necessario inserire le sezioni coinvolte.
 
-![](.//media/Architettura7.png){width="6.34375in"
+![](.//media/CaricamentiCSV7.png){width="6.34375in"
 height="1.4805555555555556in"}
 
 Per caricare il file e necessario selezionarlo tramite la funzionalità
 Scegli File e successivamente cliccare sul pulsante "Upload CSV e Salva"
 
-![](.//media/Architettura8.png){width="4.78125in"
+![](.//media/CaricamentiCSV8.png){width="4.78125in"
 height="2.1770833333333335in"}
 
 Dopo il caricamento viene mostrato l'elenco delle sezioni presenti sul
 sistema.
 
-![](.//media/Architettura9.png){width="5.911111111111111in" height="2.60625in"}
+![](.//media/CaricamentiCSV9.png){width="5.911111111111111in" height="2.60625in"}
 
 Per ogni sezione vengono esplicitati i seguenti dati:
 
@@ -195,7 +195,7 @@ Per ogni sezione vengono esplicitati i seguenti dati:
 Dalla pagina di caricamento è possibile vedere i dati presenti,
 scaricare il tracciato e caricare il file compilato.
 
-![](.//media/Architettura10.png){width="6.002777777777778in"
+![](.//media/CaricamentiCSV10.png){width="6.002777777777778in"
 height="1.6666666666666667in"}
 
 Per distinguere le diverse affluenze è necessario inserire nel file da
@@ -251,13 +251,13 @@ Oltre al caricamento massivo le affluenze possono essere modificate per
 la singola sezione, selezionando la sezione di interesse dalla tendina e
 cliccando sulla voce MODIFICA DATI
 
-![](.//media/Architettura11.png){width="3.7840277777777778in"
+![](.//media/CaricamentiCSV11.png){width="3.7840277777777778in"
 height="1.6270833333333334in"}
 
 A quel punto viene mostrata una maschera per l'inserimento dei dati e il
 consolidamento degli stessi.
 
-![](.//media/Architettura12.png){width="4.822916666666667in"
+![](.//media/CaricamentiCSV12.png){width="4.822916666666667in"
 height="1.3645833333333333in"}
 
 Il caricamento della singola sezione comporta che venga invalidato il
@@ -272,7 +272,7 @@ Infatti se tale operazione non è stata eseguita correttamente, le
 sezioni di caricamento scrutini risultano disabilitate e viene mostrato
 un messaggio di avviso.
 
-![](.//media/Architettura13.png){width="6.09375in"
+![](.//media/CaricamentiCSV13.png){width="6.09375in"
 height="3.3152777777777778in"}
 
 **Carica Scrutinio Candidato Principale**
@@ -290,7 +290,7 @@ possibile effettuare operazioni di Download e di Upload di file CSV.
 
     -   Template: File CSV compilato per il caricamento
 
-![](.//media/Architettura14.png){width="6.46875in"
+![](.//media/CaricamentiCSV14.png){width="6.46875in"
 height="2.9298611111111112in"}
 
 Il report è costituito dai seguenti dati:
@@ -359,7 +359,7 @@ effettuare operazioni di Download e di Upload di file CSV.
 
     -   Template: File CSV compilato per il caricamento
 
-![](.//media/Architettura15.png){width="4.791666666666667in"
+![](.//media/CaricamentiCSV15.png){width="4.791666666666667in"
 height="2.09375in"}
 
 Il report è costituito dai seguenti dati:
@@ -412,7 +412,7 @@ file CSV.
 
     -   Template: File CSV compilato per il caricamento
 
-> ![](.//media/Architettura16.png){width="4.760416666666667in"
+> ![](.//media/CaricamentiCSV16.png){width="4.760416666666667in"
 > height="2.0729166666666665in"}
 
 Il report è costituito dai seguenti dati:
@@ -461,7 +461,7 @@ scrutini per una singola sezione è sufficiente, all'interno della
 relativa sezione di caricamento, selezionare la sezione di interesse e
 cliccare sulla voce MODIFICA DATI.
 
-![](.//media/Architettura17.png){width="2.936111111111111in"
+![](.//media/CaricamentiCSV17.png){width="2.936111111111111in"
 height="1.71875in"}
 
 Inserire i dati da inserire e/o aggiornare e cliccare su Salva. I dati
