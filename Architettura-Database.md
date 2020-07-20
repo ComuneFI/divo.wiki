@@ -1,25 +1,14 @@
-![](media/logo.png)
+<img src="https://github.com/ComuneFI/divo/wiki/media/logo.png" width="200">
 
-
-
-
-**DIVO**
-**Data Integration Votes**
-
-
-
-
-
-
-
-
-
-**Titolo documento:** Architettura DB
-**Applicazione: **DIVO
-**Data: **2020/06/19
-**Versione: **1.0
-**Team**: DSI - Direzione Sistemi Informativi, PO Sviluppo Progetti Aziendali
-
+# DIVO
+## Data Integration VOtes
+|||
+|----|----|
+|Titolo documento| Architettura database|
+|Applicazione| DIVO|
+|Data| 2020/06/19|
+|Versione| 1.0|
+|Team| DSI - Direzione Sistemi 
 
 Il seguente documento ha lo scopo di illustrare le tabelle di maggiore interesse per il RIUSO del software.
 **Tabelle configurazione eventi elettorali relativi alla fase pre-elettorale**
@@ -296,21 +285,8 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 **Nozioni finali**
 In ogni tabella è presente un campo aggiuntivo denominato discr, che attende un valore fisso che sarà sempre ‘extended’.
 
-
-
-
-
-**Versioni del Documento**
+#### Versioni del Documento
 |            |                 |                            |
 |------------|-----------------|----------------------------|
 |**Versione**|**Autore**       |**Contenuto**               |
 |1.0         |Comune di Firenze|Prima versione del documento|
-|            |                 |                            |
-|            |                 |                            |
-|            |                 |                            |
-|            |                 |                            |
-
-
-
-
-****
