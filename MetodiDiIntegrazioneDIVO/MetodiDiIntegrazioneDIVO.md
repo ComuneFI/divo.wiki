@@ -1,4 +1,4 @@
-![](.//media/image1.png){width="2.1770833333333335in"
+![](.//media/logo.png){width="2.1770833333333335in"
 height="1.0833333333333333in"}
 
 **DIVO**
@@ -95,7 +95,3 @@ Aziendali
   **Versione**   **Autore**          **Contenuto**
   -------------- ------------------- ------------------------------
   1.0            Comune di Firenze   Prima versione del documento
-                                     
-                                     
-                                     
-                                     
