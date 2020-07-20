@@ -2,7 +2,7 @@
 
 
 # DIVO
-## Data Integration Votes
+## Data Integration VOtes
 |||
 |----|----|
 |Titolo documento| Struttura tracciati CSV|
