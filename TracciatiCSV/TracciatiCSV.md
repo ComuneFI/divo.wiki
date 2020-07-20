@@ -1,4 +1,4 @@
-![](.//media/image1.png){width="2.1840277777777777in"
+![](.//media/logo.png){width="2.1840277777777777in"
 height="1.0923611111111111in"}
 
 **DIVO**
@@ -233,7 +233,3 @@ automaticamente settato il timestamp dell'istante di caricamento.
   **Versione**   **Autore**          **Contenuto**
   -------------- ------------------- ------------------------------
   1.0            Comune di Firenze   Prima versione del documento
-                                     
-                                     
-                                     
-                                     
