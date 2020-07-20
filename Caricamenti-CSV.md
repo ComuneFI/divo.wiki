@@ -1,31 +1,23 @@
-![](media/CaricamentiCSV1.png)
+<img src="https://github.com/ComuneFI/divo/wiki/media/logo.png" width="200">
 
-
-
-
-**DIVO**
-**Data Integration VOtes**
-
-
-
-
-
-
-
-
-
-**Titolo documento:** Caricamento CSV
-**Applicazione: **DIVO
-**Data: **2020/07/07
-**Versione: **1.0
-**Team**: DSI - Direzione Sistemi Informativi, PO Sviluppo Progetti Aziendali
+# DIVO
+## Data Integration VOtes
+|||
+|----|----|
+|Titolo documento| Caricamento CSV|
+|Applicazione| DIVO|
+|Data| 2020/07/07|
+|Versione| 1.0|
+|Team| DSI - Direzione Sistemi Informativi, PO Sviluppo Progetti Aziendali|
 
 
 Per caricare i dati all’interno di DIVO, utilizzando i tracciati CSV estratti dai software sorgenti, accedere alla sezione dedicata cliccando sulla voce Carica Dati, presente nel menu “Dati applicativo sorgente”
 ![](media/CaricamentiCSV2.png)
 Comparirà l’elenco degli eventi attivi per il comune, selezionare l’evento di interesse cliccando sulla voce CARICA DATI.
 Dalla schermata è possibile inserire le informazioni riguardanti il candidato principale le liste e i candidati che appoggiano le liste, da associare all’ente. Essendo le anagrafiche dei candidati e delle liste, associate all’Ente e non ai singoli eventi, il file da caricare è unico per tutti gli eventi.
+
 ![](media/CaricamentiCSV3.png)
+
 **Per il caricamento dei file, assicurarsi che i tracciati abbiano i nomi delle colonne uguali a quelli definiti nel documento e che i dati siano separati da apposito carattere separatore “;”**
 **Ove prevista la colonna Timestamp inserire la data e ora del dato, il valore del Timestamp viene utilizzato per discriminare i dati variati rispetto all’ultimo invio. Se il dato non viene specificato il sistema assegna in automatico la data e ora di caricamento dei dati.**
 **Carica Candidato Presidente**
