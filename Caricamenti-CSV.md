@@ -232,13 +232,10 @@ Nel caso in cui si rendesse necessario inserire un dato tra affluenze e scrutini
 Inserire i dati da inserire e/o aggiornare e cliccare su Salva. I dati deselezionati o vuoti non vengono salvati.
 In questo caso la data e ora associata all’acquisizione del dato risulta essere quella di salvataggio della stessa.
 
+#### Versioni del Documento
+|            |                     |                                |
+|------------|---------------------|--------------------------------|
+|**Versione**|**Autore**           |**Contenuto**                   |
+|**1.0**     |**Comune di Firenze**|**Prima versione del documento**|
 
-**Versioni del Documento**
-|            |                 |                            |
-|------------|-----------------|----------------------------|
-|**Versione**|**Autore**       |**Contenuto**               |
-|1.0         |Comune di Firenze|Prima versione del documento|
-|            |                 |                            |
-|            |                 |                            |
-|            |                 |                            |
-|            |                 |                            |
+
