@@ -47,7 +47,7 @@ Gli Eventi sono registrati sul sistema nelle seguenti tabelle:
 |**evento**            |**String**      |**Descrizione breve dell’evento**                                                                                           |
 |**descrizione_evento**|**String**      |**Descrizione dell’evento**                                                                                                 |
 |**configurazioni**    |**String**      |**Set di configurazione dell’evento (formato JSON)**                                                                        |
-|**off**               |**Boolean**     |**Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)******|
+|**off**               |**Boolean**     |**Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**|
 |**stato_wf**          |**String**      |**Stato dell’evento, indica in che stato si trova l’evento all’interno del workflow.**                                      |
 
 ****
