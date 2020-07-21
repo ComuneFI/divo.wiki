@@ -89,12 +89,15 @@ Per ogni sezione vengono esplicitati i seguenti dati:
 * Avere i campi Numero e Descrizione separati dal carattere “;”
 * Il Numero di una sezione NON deve ripetersi più di una volta all’interno del file essendo il dato utilizzato per riferire in modo univoco la sezione nei successivi caricamenti
   Ogni nuovo caricamento comporta **la cancellazione delle precedenti sezioni** associate all’evento, risulta quindi impossibile effettuare dei nuovi caricamenti se almeno una sezione è associata ad una comunicazione (Affluenze, Scrutini o altro). Si consiglia quindi di controllare accuratamente che l’inserimento sia corretto, prima di procedere con le fasi successive.
+
   **Tutte le sezioni DEVONO essere caricate un’unica volta prima di procedere con altri inserimenti.**
+
   **Nel caso in cui si rendesse necessario caricare nuovamente le sezioni perché in fase successiva ci si è accorti di un errore, sarà necessario settare nuovamente l’Evento elettorale ripartendo dal RECUPERA INFORMAZIONI DA REGIONE TOSCANA ed eseguire nuovamente TUTTE le successive operazioni di configurazione ed invio.**
-  ****
-**Carica Affluenze: REGIONALI – Affluenza \***
+
+
+**Carica Affluenze: REGIONALI – Affluenza**
+
 Dalla pagina di caricamento è possibile vedere i dati presenti, scaricare il tracciato e caricare il file compilato.
-****
 
 ![](media/CaricamentiCSV10.png)
 Per distinguere le diverse affluenze è necessario inserire nel file da caricare, l’informazione dell’id in DIVO di tale comunicazione (il dato Confxcandidato_id).
@@ -124,12 +127,14 @@ A quel punto viene mostrata una maschera per l’inserimento dei dati e il conso
 Il caricamento della singola sezione comporta che venga invalidato il pregresso associato alla sezione coinvolta.
 
 **Carica Scrutini**
+
 Prima di poter procedere con il caricamento dei relativi scrutini, è necessario aver configurato i dati.
 Infatti se tale operazione non è stata eseguita correttamente, le sezioni di caricamento scrutini risultano disabilitate e viene mostrato un messaggio di avviso.
 ![](media/CaricamentiCSV13.png)
 
 **Carica Scrutinio Candidato Principale**
-**Dalla pagina di caricamento dello scrutinio del candidato principale è possibile effettuare operazioni di Download e di Upload di file CSV.**
+
+Dalla pagina di caricamento dello scrutinio del candidato principale è possibile effettuare operazioni di Download e di Upload di file CSV.
     *     **Download File**
         *         **Report: File CSV che mostra i dati presenti sul DB**
         *         **Template: File CSV da utilizzare per successivi caricamenti**
@@ -167,13 +172,14 @@ Nel caso di informazioni riguardanti i voti nulli il Cognome deve avere i seguen
 
 
 **Carica Scrutinio Liste**
-**Dalla pagina di caricamento dello scrutinio delle liste è possibile effettuare operazioni di Download e di Upload di file CSV.**
+
+Dalla pagina di caricamento dello scrutinio delle liste è possibile effettuare operazioni di Download e di Upload di file CSV.
     *     **Download File**
         *         **Report: File CSV che mostra i dati presenti sul DB**
         *         **Template: File CSV da utilizzare per successivi caricamenti**
     *     **Upload File**
         *         **Template: File CSV compilato per il caricamento**
-****
+
 ![](media/CaricamentiCSV15.png)
 Il report è costituito dai seguenti dati:
 * Evento: Descrizione evento elettorale
@@ -195,7 +201,8 @@ Essere costituito dalle seguenti colonne separate da “;”
   Nel caso in cui il timestamp non fosse presente, il sistema assegna in automatico il timestamp dell’istante di caricamento.
 
 **Carica Scrutinio Preferenze di Lista**
-**Dalla pagina di caricamento dello scrutinio dei candidati che appoggiano le liste è possibile effettuare operazioni di Download e di Upload di file CSV.**
+
+Dalla pagina di caricamento dello scrutinio dei candidati che appoggiano le liste è possibile effettuare operazioni di Download e di Upload di file CSV.
     *     **Download File**
         *         **Report: File CSV che mostra i dati presenti sul DB**
         *         **Template: File CSV da utilizzare per successivi caricamenti**
