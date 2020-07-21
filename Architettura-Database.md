@@ -274,8 +274,8 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 **Nozioni finali**
 In ogni tabella è presente un campo aggiuntivo denominato discr, che attende un valore fisso che sarà sempre ‘extended’.
 
-#### Versioni del Documento
-|            |                 |                            |
-|------------|-----------------|----------------------------|
-|**Versione**|**Autore**       |**Contenuto**               |
-|1.0         |Comune di Firenze|Prima versione del documento|
+#### Versioni della Pagina
+|            |                     |                                |
+|------------|---------------------|--------------------------------|
+|**Versione**|**Autore**           |**Contenuto**                   |
+|1.0     |Comune di Firenze|Prima versione del documento|
