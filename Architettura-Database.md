@@ -2,6 +2,7 @@
 Il seguente documento ha lo scopo di illustrare le tabelle di maggiore interesse per il RIUSO del software.
 
 **Tabelle configurazione eventi elettorali relativi alla fase pre-elettorale**
+
 **Tabelle di configurazione Eventi**
 
 Gli Eventi elettorali vengono caricati sul sistema DIVO recuperandoli dai servizi di integrazione messi a disposizione da Regione Toscana per la fase pre-elettorale.
