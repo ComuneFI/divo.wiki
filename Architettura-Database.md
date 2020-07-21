@@ -70,7 +70,7 @@ Tali tabelle vengono utilizzate per la configurazione dei dati tramite l’appos
 |**id**        |**Int NOT NULL**|**Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)**                      |
 |**ente_id**   |**Int NOT NULL**|**Chiave esterna dell’Ente**                                                                                            |
 |**nome**      |**String**      |**Nome del candidato presidente**                                                                                       |
-|**cognome**   |**String******  |**Cognome del candidato presidente**                                                                                    |
+|**cognome**   |**String** |**Cognome del candidato presidente**                                                                                    |
 |**Id_source** |**Int **        |**Identificativo univoco che riferisce il dato all’interno del sistema sorgente**                                       |
 |**off**       |**Boolean**     |**Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**|
 |**timestamp** |**Timestamp**   |**Timestamp di inserimento del record**                                                                                 |
@@ -83,8 +83,8 @@ Tali tabelle vengono utilizzate per la configurazione dei dati tramite l’appos
 |**id**        |**Int NOT NULL**|**Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)**                      |
 |**ente_id**   |**Int NOT NULL**|**Chiave esterna dell’Ente**                                                                                            |
 |**lista_desc**|**String**      |**Descrizione lista **                                                                                                  |
-|**nome_cand** |**String******  |**Riferimento al candidato presidente della lista**                                                                     |
-|**Id_source** |**Int **        |**Identificativo univoco che riferisce il dato all’interno del sistema sorgente**                                       |
+|**nome_cand** |**String** |**Riferimento al candidato presidente della lista**                                                                     |
+|**Id_source** |**Int**        |**Identificativo univoco che riferisce il dato all’interno del sistema sorgente**                                       |
 |**off**       |**Boolean**     |**Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**|
 |**timestamp** |**Timestamp**   |**Timestamp di inserimento del record**                                                                                 |
 
@@ -96,8 +96,8 @@ Tali tabelle vengono utilizzate per la configurazione dei dati tramite l’appos
 |**id**        |**Int NOT NULL**|**Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)**                      |
 |**ente_id**   |**Int NOT NULL**|**Chiave esterna dell’Ente**                                                                                            |
 |**nome**      |**String**      |**Nome del candidato presidente**                                                                                       |
-|**cognome**   |**String******  |**Cognome del candidato presidente**                                                                                    |
-|**Id_source** |**Int **        |**Identificativo univoco che riferisce il dato all’interno del sistema sorgente**                                       |
+|**cognome**   |**String**  |**Cognome del candidato presidente**                                                                                    |
+|**Id_source** |**Int**        |**Identificativo univoco che riferisce il dato all’interno del sistema sorgente**                                       |
 |**off**       |**Boolean**     |**Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**|
 |**timestamp** |**Timestamp**   |**Timestamp di inserimento del record**                                                                                 |
 |**rxlista_id**|**Int**         |**Chiave esterna della lista appoggiata dal candidato**                                                                 |
@@ -124,7 +124,7 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 |**Nome campo**|**Tipo Campo**  |**Contenuto Campo**                                                                                                     |
 |**id**        |**Int NOT NULL**|**Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)**                      |
 |evento_id     |**Int NOT NULL**|**Chiave esterna Ente**                                                                                                 |
-|circ_desc**** |**String**      |**Descrizione lista ******                                                                                              |
+|circ_desc**** |**String**      |**Descrizione lista**                                                                                              |
 |**off**       |**Boolean**     |**Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**|
 |**Id_source** |**String**      |**Identificativo univoco che riferisce il dato all’interno del sistema sorgente**                                       |
 |id_target**** |**String**      |**Identificativo univoco che riferisce il dato all’interno del servizio di RT**                                         |
@@ -137,8 +137,8 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 |**Nome campo**|**Tipo Campo**  |**Contenuto Campo**                                                                               |
 |**id**        |**Int NOT NULL**|**Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)**|
 |circo_id      |**Int NOT NULL**|**Chiave esterna Circoscrizione**                                                                 |
-|numero        |**Int **        |**Numero della sezione**                                                                          |
-|descrizione   |**String******  |**Descrizione della sezione**                                                                     |
+|numero        |**Int**        |**Numero della sezione**                                                                          |
+|descrizione   |**String**  |**Descrizione della sezione**                                                                     |
 |stato_wf****  |**String**      |**Indica lo stato di avanzamento della sezione**                                                  |
 
 
@@ -164,7 +164,7 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 |**id**                 |**Int NOT NULL**|**Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)**                      |
 |evento_id              |**Int NOT NULL**|**Chiave esterna Evento**                                                                                               |
 |comunicazione_desc     |**String**      |**Descrizione comunicazione**                                                                                           |
-|comunicazione_codice   |**Int******     |**Codice della comunicazione**                                                                                          |
+|comunicazione_codice   |**Int**    |**Codice della comunicazione**                                                                                          |
 |comunicazione_final****|**Boolean**     |**[0\|1] ****0 nel caso in cui l’affluenza sia parziale****1 nel caso in cui si tratti di affluenza finale******         |
 |configurazioni         |**String**      |**Estratto del JSON ricevuto dalla RT con le indicazioni dei dati della comunicazione**                                 |
 |**off**                |**Boolean**     |**Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**|
@@ -175,8 +175,8 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 |**Nome campo**         |**Tipo Campo**      |**Contenuto Campo**                                                                                                                       |
 |**id**                 |**Int NOT NULL**    |**Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)**                                        |
 |rxsezione_id           |**Int NOT NULL**    |**Chiave esterna Sezione di riferimento**                                                                                                 |
-|confxvotanti_id        |**Int NOT NULL******|**Chiave esterna Comunicazione di riferimento******                                                                                       |
-|num_votanti_maschi     |**Int******         |**Numero votanti maschi**                                                                                                                 |
+|confxvotanti_id        |**Int NOT NULL**|**Chiave esterna Comunicazione di riferimento**                                                                                       |
+|num_votanti_maschi     |**Int**        |**Numero votanti maschi**                                                                                                                 |
 |num_votanti_femmine****|**Int**             |**Numero votanti femmine**                                                                                                                |
 |num_votanti_totali     |**Int**             |**Numero votanti totale**                                                                                                                 |
 |**off**                |**Boolean**         |**Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**                  |
