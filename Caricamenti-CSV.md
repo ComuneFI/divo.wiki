@@ -1,5 +1,7 @@
 Per caricare i dati all’interno di DIVO, utilizzando i tracciati CSV estratti dai software sorgenti, accedere alla sezione dedicata cliccando sulla voce Carica Dati, presente nel menu “Dati applicativo sorgente”
+
 ![](media/CaricamentiCSV2.png)
+
 Comparirà l’elenco degli eventi attivi per il comune, selezionare l’evento di interesse cliccando sulla voce CARICA DATI.
 Dalla schermata è possibile inserire le informazioni riguardanti il candidato principale le liste e i candidati che appoggiano le liste, da associare all’ente. Essendo le anagrafiche dei candidati e delle liste, associate all’Ente e non ai singoli eventi, il file da caricare è unico per tutti gli eventi.
 
