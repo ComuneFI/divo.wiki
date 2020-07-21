@@ -42,11 +42,11 @@ Il servizio restituisce l'elenco delle comunicazioni elettorali attivate sul sis
 
   Nel dettaglio:
 
-    CSV Candidato principale
+  * CSV Candidato principale
 
   ![](media/DocumentazioneDIVO10.png)
 
-    CSV Liste e Candidati secondari
+  * CSV Liste e Candidati secondari
 
   ![](media/DocumentazioneDIVO11.png)
 
@@ -133,7 +133,7 @@ Il SERVICE 3.1 - INVIA MODIFICA VOTANTI dà la possibilità di comunicare i dati
 
 Il sistema mette a disposizione due funzionalità: Invia dati solo modificati per inviare le sole affluenze variate e invia tutto per l’invio di tutte le affluenze, si consiglia di usare la seconda funzionalità solamente se è effettivamente necessario.
 ### Scrutini
-Il SERVICE 3.2 - INVIO MODIFICA SCRUTINI permette l’invio relativo alla comunicazione delle preferenze attinenti i candidato presidente e delle liste se presenti, in alternativa il voto delle liste è impostato a 0. L’invio avviene **una sezione alla volta. ** 
+Il SERVICE 3.2 - INVIO MODIFICA SCRUTINI permette l’invio relativo alla comunicazione delle preferenze attinenti i candidato presidente e delle liste se presenti, in alternativa il voto delle liste è impostato a 0. L’invio avviene **una sezione alla volta.** 
 
 ### Preferenze
 Il SERVICE 3.3 - INVIO MODIFICA PREFERENZE permette l’invio relativo ai voti ricevuti dai candidati secondari. L’invio avviene **una sezione alla volta.**
