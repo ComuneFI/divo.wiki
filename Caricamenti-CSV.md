@@ -1,4 +1,4 @@
-Per caricare i dati all’interno di DIVO, utilizzando i tracciati CSV estratti dai software sorgenti, accedere alla sezione dedicata cliccando sulla voce Carica Dati, presente nel menu “Dati applicativo sorgente”
+Per caricare i dati all’interno di DIVO, utilizzando i tracciati CSV estratti dai software sorgenti, accedere alla sezione dedicata cliccando sulla voce Carica Dati, presente nel menu “Dati applicativo sorgente”.
 
 ![](media/CaricamentiCSV2.png)
 
@@ -10,7 +10,10 @@ Dalla schermata è possibile inserire le informazioni riguardanti il candidato p
 ![](media/CaricamentiCSV3.png)
 
 **Per il caricamento dei file, assicurarsi che i tracciati abbiano i nomi delle colonne uguali a quelli definiti nel documento e che i dati siano separati da apposito carattere separatore “;”**
+
 **Ove prevista la colonna Timestamp inserire la data e ora del dato, il valore del Timestamp viene utilizzato per discriminare i dati variati rispetto all’ultimo invio. Se il dato non viene specificato il sistema assegna in automatico la data e ora di caricamento dei dati.**
+
+
 **Carica Candidato Presidente**
 Il sistema mostra i dati relativi i candidati principali:
 ![](media/CaricamentiCSV4.png)
