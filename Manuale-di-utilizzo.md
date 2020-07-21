@@ -121,8 +121,11 @@ Nell’esempio in figura l’evento si trova nello stato ***Config******. Candid
 
 
 ![](media/DocumentazioneDIVO26.png)
+
 Stato sezioni: Lo stesso layout è adoperato per la visualizzazione dello stato delle singole sezioni.
+
 ![](media/DocumentazioneDIVO27.png)
+
 Lo stato delle singole sezioni mostra in dettaglio lo stato di avanzamento delle elezioni all’interno dei singoli seggi.
 
 ### Archivio logs Divo
