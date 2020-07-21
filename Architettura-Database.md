@@ -72,7 +72,7 @@ Tali tabelle vengono utilizzate per la configurazione dei dati tramite l’appos
 |**nome**      |String      |Nome del candidato presidente                                                                                       |
 |**cognome**   |String |Cognome del candidato presidente                                                                                    |
 |**Id_source** |Int         |Identificativo univoco che riferisce il dato all’interno del sistema sorgente                                       |
-|**off**       |Boolean     |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**|
+|**off**       |Boolean     |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)|
 |**timestamp** |Timestamp   |Timestamp di inserimento del record                                                                                 |
 
 
@@ -246,7 +246,7 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 |**sent**                       |Int             |[0\|1] 0 nel caso di dato che non è ancora stato inviato al servizio target 1 nel caso di dato già inviato al servizio target   |
 |**numero_voti**                |Int NOT NULL    |Numero di preferenze raccolte                                                                                                         |
 |**actionlogs_id**              |Int             |Chiave esterna ai Logs.In sede di nuovo record sarà NULL, popolato poi in automatico quando il record passa da sent = 0 a sent = 1|
-|**off**                        |Boolean         |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**                  |
+|**off**                        |Boolean         |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)                  |
 |**timestamp**                  |Timestamp       |Timestamp di ultimo aggiornamento dei dati                                                                                            |
 |**ins_date**                   |Timestamp       |Contiene la data di inserimento del record su Divo                                                                                    |
 
