@@ -12,7 +12,7 @@
 
 ### Accesso al sistema
 
- <center> ![](media/DocumentazioneDIVO1.png) </center>
+ `center` ![](media/DocumentazioneDIVO1.png) 
 
 Una volta effettuato l’accesso al sistema, la pagina iniziale permette l’accesso agli step necessari per la corretta gestione del flusso di lavoro
 
