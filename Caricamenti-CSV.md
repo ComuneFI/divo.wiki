@@ -135,14 +135,13 @@ Infatti se tale operazione non è stata eseguita correttamente, le sezioni di ca
 ### Carica Scrutinio Candidato Principale
 
 Dalla pagina di caricamento dello scrutinio del candidato principale è possibile effettuare operazioni di Download e di Upload di file CSV.
-    *     **Download File**
-        *         **Report: File CSV che mostra i dati presenti sul DB**
-        *         **Template: File CSV da utilizzare per successivi caricamenti**
-    *     **Upload File**
-        *         **Template: File CSV compilato per il caricamento**
-      ****
-                      ****
-  ****
+* **Download File**
+  * Report: File CSV che mostra i dati presenti sul DB
+  * Template: File CSV da utilizzare per successivi caricamenti
+* **Upload File**
+  * Template: File CSV compilato per il caricamento
+
+
 ![](media/CaricamentiCSV14.png)
 Il report è costituito dai seguenti dati:
 * Evento: Descrizione evento elettorale
