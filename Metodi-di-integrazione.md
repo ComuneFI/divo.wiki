@@ -32,8 +32,8 @@ Caricamento da file CSV
 Divo mette a disposizione delle interfacce grafiche che permettono l’inserimento dei dati tramite upload di file CSV. Queste interfacce possono essere utilizzate da una molteplicità di utenti anche non esperti informatici e richiedono l’inserimento dei dati raggruppati per seggio di riferimento. Nel caricamento da CSV è necessario utilizzare il format presente sul sistema, scaricarlo, compilarlo e infine ricaricarlo sul sistema. Si presta di fare attenzione al formato del file CSV che viene estratto e non modificare le colonne o il carattere separatore.
   Profilo utente: *standard (con conoscenza di CSV)*
 
-#### Versioni del Documento
+#### Versioni della Pagina
 |            |                     |                                |
 |------------|---------------------|--------------------------------|
 |**Versione**|**Autore**           |**Contenuto**                   |
-|**1.0**     |**Comune di Firenze**|**Prima versione del documento**|
+|1.0     |Comune di Firenze|Prima versione del documento|
