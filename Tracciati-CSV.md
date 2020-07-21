@@ -1,15 +1,3 @@
-<img src="https://github.com/ComuneFI/divo/wiki/media/logo.png" width="200">
-
-
-# DIVO
-## Data Integration VOtes
-|||
-|----|----|
-|Titolo documento| Struttura tracciati CSV|
-|Applicazione| DIVO|
-|Data| 2020/07/07|
-|Versione| 1.0|
-|Team| DSI - Direzione Sistemi Informativi, PO Sviluppo Progetti Aziendali|
 
 ### Tracciati CSV per caricamenti riguardanti ***TUTTE LE SEZIONI***
 Di seguito viene esplicitata la sintassi dei tracciati CSV che è possibile caricare all’interno del sistema.
