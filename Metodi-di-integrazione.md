@@ -28,3 +28,4 @@ Divo mette a disposizione delle interfacce grafiche che permettono l’inserimen
 |------------|---------------------|--------------------------------|
 |**Versione**|**Autore**           |**Contenuto**                   |
 |1.0     |Comune di Firenze|Prima versione del documento|
+|1.1     |Comune di Firenze|2020/07/21 Pronto per la condivisione|
