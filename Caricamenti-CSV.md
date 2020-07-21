@@ -162,9 +162,9 @@ Essere costituito dalle seguenti colonne separate da “;”
 *     Voti: Voti ricevuti dal candidato
 *     Timestamp: Data e ora del dato
 Nel caso di informazioni riguardanti i voti nulli il Cognome deve avere i seguenti valori:
-* __BIANCHE__  (schede bianche)
-*  __CONTESTATE__ (schede contestate)
-*  __NULLE__  (schede nulle)
+* \_\_BIANCHE\_\_  (schede bianche)
+*  \_\_CONTESTATE\_\_ (schede contestate)
+*  \_\_NULLE\_\_  (schede nulle)
   E l’Id Candidato deve avere valore 0
   Nel caso in cui il timestamp non fosse presente, il sistema assegna in automatico il timestamp dell’istante di caricamento.
 
