@@ -80,11 +80,11 @@ Tali tabelle vengono utilizzate per la configurazione dei dati tramite l’appos
 |              |                |                                                                                                                        |
 |--------------|----------------|------------------------------------------------------------------------------------------------------------------------|
 |**Nome campo**|**Tipo Campo**  |**Contenuto Campo**                                                                                                     |
-|**id**        |Int NOT NULL|Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)**                      |
+|**id**        |Int NOT NULL|Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)                      |
 |**ente_id**   |Int NOT NULL|Chiave esterna dell’Ente                                                                                           |
 |**lista_desc**|String     |Descrizione lista                                                                                                  |
-|**nome_cand** |String |**Riferimento al candidato presidente della lista**                                                                     |
-|**Id_source** |Int       |Identificativo univoco che riferisce il dato all’interno del sistema sorgente**                                       |
+|**nome_cand** |String |Riferimento al candidato presidente della lista                                                                     |
+|**Id_source** |Int       |Identificativo univoco che riferisce il dato all’interno del sistema sorgente                                       |
 |**off**       |Boolean     |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)|
 |**timestamp** |Timestamp   |Timestamp di inserimento del record                                                                                |
 
@@ -175,7 +175,7 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 |**Nome campo**         |**Tipo Campo**      |**Contenuto Campo**                                                                                                                       |
 |**id**                 |Int NOT NULL    |Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)                                        |
 |**rxsezione_id**           |Int NOT NULL    |Chiave esterna Sezione di riferimento                                                                                                 |
-|**confxvotanti_id**        |Int NOT NULL|**Chiave esterna Comunicazione di riferimento                                                                                       |
+|**confxvotanti_id**        |Int NOT NULL|Chiave esterna Comunicazione di riferimento                                                                                       |
 |**num_votanti_maschi**     |Int        |Numero votanti maschi                                                                                                                 |
 |**num_votanti_femmine**|Int             |Numero votanti femmine                                                                                                                |
 |**num_votanti_totali**     |Int             |Numero votanti totale                                                                                                                 |
