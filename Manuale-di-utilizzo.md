@@ -11,9 +11,9 @@
 |Team| DSI - Direzione Sistemi Informativi, PO Sviluppo Progetti Aziendali|
 
 ### Accesso al sistema
-<p align="center">
+
   ![](media/DocumentazioneDIVO1.png) 
-</p>
+
 
 Una volta effettuato l’accesso al sistema, la pagina iniziale permette l’accesso agli step necessari per la corretta gestione del flusso di lavoro
 
