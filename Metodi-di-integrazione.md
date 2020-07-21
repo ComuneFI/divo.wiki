@@ -1,15 +1,3 @@
-<img src="https://github.com/ComuneFI/divo/wiki/media/logo.png" width="200">
-
-# DIVO
-## Data Integration VOtes
-|||
-|----|----|
-|Titolo documento| Metodi di integrazione|
-|Applicazione| DIVO|
-|Data| 2020/06/19|
-|Versione| 1.0|
-|Team| DSI - Direzione Sistemi Informativi, PO Sviluppo Progetti Aziendali|
-
 ## Il sistema mette a disposizione metodi di integrazione con l’applicativo locale di gestione dei seggi, che possono riguardare:
 ### 1. L’intervento diretto di inserimento sul DB, tramite client di accessi al DB
 Il caricamento tramite DB avviene utilizzando dei software di accesso allo stesso (disponibili anche con licenza Open Source) che permettono di interfacciarsi con la base dati e mettono a disposizione funzionalità di caricamento massivo come file sql o csv. **Tale operazione richiede una conoscenza approfondita dello schema dati e una dimestichezza dello stesso da parte di tutte le persone che si occuperanno di eseguire tale operazione.***
