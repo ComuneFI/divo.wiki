@@ -9,9 +9,9 @@ Dalla schermata è possibile inserire le informazioni riguardanti il candidato p
 
 ![](media/CaricamentiCSV3.png)
 
-**Per il caricamento dei file, assicurarsi che i tracciati abbiano i nomi delle colonne uguali a quelli definiti nel documento e che i dati siano separati da apposito carattere separatore “;”**
+> **Per il caricamento dei file, assicurarsi che i tracciati abbiano i nomi delle colonne uguali a quelli definiti nel documento e che i dati siano separati da apposito carattere separatore “;”**
 
-**Ove prevista la colonna Timestamp inserire la data e ora del dato, il valore del Timestamp viene utilizzato per discriminare i dati variati rispetto all’ultimo invio. Se il dato non viene specificato il sistema assegna in automatico la data e ora di caricamento dei dati.**
+> **Ove prevista la colonna Timestamp inserire la data e ora del dato, il valore del Timestamp viene utilizzato per discriminare i dati variati rispetto all’ultimo invio. Se il dato non viene specificato il sistema assegna in automatico la data e ora di caricamento dei dati.**
 
 
 
@@ -90,9 +90,9 @@ Per ogni sezione vengono esplicitati i seguenti dati:
 * Il Numero di una sezione NON deve ripetersi più di una volta all’interno del file essendo il dato utilizzato per riferire in modo univoco la sezione nei successivi caricamenti
   Ogni nuovo caricamento comporta **la cancellazione delle precedenti sezioni** associate all’evento, risulta quindi impossibile effettuare dei nuovi caricamenti se almeno una sezione è associata ad una comunicazione (Affluenze, Scrutini o altro). Si consiglia quindi di controllare accuratamente che l’inserimento sia corretto, prima di procedere con le fasi successive.
 
-  **Tutte le sezioni DEVONO essere caricate un’unica volta prima di procedere con altri inserimenti.**
+>   **Tutte le sezioni DEVONO essere caricate un’unica volta prima di procedere con altri inserimenti.**
 
-  **Nel caso in cui si rendesse necessario caricare nuovamente le sezioni perché in fase successiva ci si è accorti di un errore, sarà necessario settare nuovamente l’Evento elettorale ripartendo dal RECUPERA INFORMAZIONI DA REGIONE TOSCANA ed eseguire nuovamente TUTTE le successive operazioni di configurazione ed invio.**
+>   **Nel caso in cui si rendesse necessario caricare nuovamente le sezioni perché in fase successiva ci si è accorti di un errore, sarà necessario settare nuovamente l’Evento elettorale ripartendo dal RECUPERA INFORMAZIONI DA REGIONE TOSCANA ed eseguire nuovamente TUTTE le successive operazioni di configurazione ed invio.**
 
 
 ### Carica Affluenze: REGIONALI – Affluenza
