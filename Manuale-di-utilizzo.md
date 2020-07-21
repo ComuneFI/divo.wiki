@@ -1,14 +1,3 @@
-<img src="https://github.com/ComuneFI/divo/wiki/media/logo.png" width="200">
-
-# DIVO
-## Data Integration VOtes
-|||
-|----|----|
-|Titolo documento| Manuale di utilizzo|
-|Applicazione| DIVO|
-|Data| 2020/06/19|
-|Versione| 1.0|
-|Team| DSI - Direzione Sistemi Informativi, PO Sviluppo Progetti Aziendali|
 
 ### Accesso al sistema
 
@@ -181,8 +170,9 @@ Cliccando invece direttamente sull’esito della operazione, è possibile accede
 
 ![](media/DocumentazioneDIVO30.png)
 
-#### Versioni del Documento
-|            |                 |                            |
-|------------|-----------------|----------------------------|
-|**Versione**|**Autore**       |**Contenuto**               |
-|1.0         |Comune di Firenze|Prima versione del documento|
+#### Versioni della Pagina
+|            |                     |                                |
+|------------|---------------------|--------------------------------|
+|**Versione**|**Autore**           |**Contenuto**                   |
+|1.0     |Comune di Firenze|Prima versione del documento|
+
