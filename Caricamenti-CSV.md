@@ -1,16 +1,3 @@
-<img src="https://github.com/ComuneFI/divo/wiki/media/logo.png" width="200">
-
-# DIVO
-## Data Integration VOtes
-|||
-|----|----|
-|Titolo documento| Caricamento CSV|
-|Applicazione| DIVO|
-|Data| 2020/07/07|
-|Versione| 1.0|
-|Team| DSI - Direzione Sistemi Informativi, PO Sviluppo Progetti Aziendali|
-
-
 Per caricare i dati all’interno di DIVO, utilizzando i tracciati CSV estratti dai software sorgenti, accedere alla sezione dedicata cliccando sulla voce Carica Dati, presente nel menu “Dati applicativo sorgente”
 ![](media/CaricamentiCSV2.png)
 Comparirà l’elenco degli eventi attivi per il comune, selezionare l’evento di interesse cliccando sulla voce CARICA DATI.
@@ -234,7 +221,7 @@ Nel caso in cui si rendesse necessario inserire un dato tra affluenze e scrutini
 Inserire i dati da inserire e/o aggiornare e cliccare su Salva. I dati deselezionati o vuoti non vengono salvati.
 In questo caso la data e ora associata all’acquisizione del dato risulta essere quella di salvataggio della stessa.
 
-#### Versioni del Documento
+#### Versioni della Pagina
 |            |                     |                                |
 |------------|---------------------|--------------------------------|
 |**Versione**|**Autore**           |**Contenuto**                   |
