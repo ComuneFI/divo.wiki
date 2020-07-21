@@ -173,17 +173,17 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 |                       |                    |                                                                                                                                          |
 |-----------------------|--------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 |**Nome campo**         |**Tipo Campo**      |**Contenuto Campo**                                                                                                                       |
-|**id**                 |**Int NOT NULL**    |**Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)**                                        |
-|rxsezione_id           |**Int NOT NULL**    |**Chiave esterna Sezione di riferimento**                                                                                                 |
-|confxvotanti_id        |**Int NOT NULL**|**Chiave esterna Comunicazione di riferimento**                                                                                       |
-|num_votanti_maschi     |**Int**        |**Numero votanti maschi**                                                                                                                 |
-|num_votanti_femmine****|**Int**             |**Numero votanti femmine**                                                                                                                |
-|num_votanti_totali     |**Int**             |**Numero votanti totale**                                                                                                                 |
-|**off**                |**Boolean**         |**Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**                  |
-|**timestamp**          |**Timestamp**       |**Timestamp di ultimo aggiornamento dei dati**                                                                                            |
-|**sent**               |**Int**             |**[0\|1] ****0 nel caso di dato che non è ancora stato inviato al servizio target****1 nel caso di dato già inviato al servizio target**   |
-|**actionlogs_id**      |**Int**             |**Chiave esterna ai Logs.****In sede di nuovo record sarà NULL, popolato poi in automatico quando il record passa da sent = 0 a sent = 1**|
-|**ins_date**           |**Timestamp**       |**Contiene la data di inserimento del record su Divo**                                                                                    |
+|**id**                 |Int NOT NULL    |Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)                                        |
+|**rxsezione_id**           |Int NOT NULL    |Chiave esterna Sezione di riferimento                                                                                                 |
+|**confxvotanti_id**        |Int NOT NULL|**Chiave esterna Comunicazione di riferimento                                                                                       |
+|**num_votanti_maschi**     |Int        |Numero votanti maschi                                                                                                                 |
+|**num_votanti_femmine**|Int             |Numero votanti femmine                                                                                                                |
+|**num_votanti_totali**     |Int             |Numero votanti totale                                                                                                                 |
+|**off**                |Boolean         |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)                  |
+|**timestamp**          |Timestamp       |Timestamp di ultimo aggiornamento dei dati                                                                                            |
+|**sent**               |Int             |[0\|1] 0 nel caso di dato che non è ancora stato inviato al servizio target 1 nel caso di dato già inviato al servizio target   |
+|**actionlogs_id**      |Int             |Chiave esterna ai Logs.In sede di nuovo record sarà NULL, popolato poi in automatico quando il record passa da sent = 0 a sent = 1|
+|**ins_date**           |Timestamp       |Contiene la data di inserimento del record su Divo                                                                                    |
 
 
 
@@ -207,16 +207,16 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 |                         |                    |                                                                                                                                          |
 |-------------------------|--------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 |**Nome campo**           |**Tipo Campo**      |**Contenuto Campo**                                                                                                                       |
-|**id**                   |**Int NOT NULL**    |**Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)**                                        |
-|rxsezione_id             |**Int NOT NULL**    |**Chiave esterna Sezioni**                                                                                                                |
-|candidato_principale_id  |**Int NOT NULL******|**Chiave esterna al Candidato Principale**                                                                                                |
-|voti_totale_candidato****|**Int ******        |**Numero di voti raccolti**                                                                                                               |
-|voti_dicui_solo_candidato|**Int**             |**Numero di voti raccolti per il solo candidato**                                                                                         |
-|**actionlogs_id**        |**Int**             |**Chiave esterna ai Logs.****In sede di nuovo record sarà NULL, popolato poi in automatico quando il record passa da sent = 0 a sent = 1**|
-|**off**                  |**Boolean**         |**Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**                  |
-|**timestamp**            |**Timestamp**       |**Timestamp di ultimo aggiornamento dei dati**                                                                                            |
-|**ins_date**             |**Timestamp**       |**Contiene la data di inserimento del record su Divo**                                                                                    |
-|**sent**                 |**Int**             |**[0\|1] ****0 nel caso di dato che non è ancora stato inviato al servizio target****1 nel caso di dato già inviato al servizio target**   |
+|**id**                   |Int NOT NULL    |Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)                                        |
+|**rxsezione_id**             |Int NOT NULL    |Chiave esterna Sezioni                                                                                                                |
+|**candidato_principale_id**  |Int NOT NULL|Chiave esterna al Candidato Principale                                                                                                |
+|**voti_totale_candidato**|Int        |Numero di voti raccolti                                                                                                               |
+|**voti_dicui_solo_candidato**|Int             |Numero di voti raccolti per il solo candidato                                                                                         |
+|**actionlogs_id**        |Int             |Chiave esterna ai Logs.In sede di nuovo record sarà NULL, popolato poi in automatico quando il record passa da sent = 0 a sent = 1|
+|**off**                  |Boolean         |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)                  |
+|**timestamp**            |Timestamp       |Timestamp di ultimo aggiornamento dei dati                                                                                           |
+|**ins_date**             |Timestamp       |Contiene la data di inserimento del record su Divo                                                                                    |
+|**sent**                 |Int            |[0\|1] 0 nel caso di dato che non è ancora stato inviato al servizio target 1 nel caso di dato già inviato al servizio target  |
 
 
 
@@ -224,31 +224,31 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 |                   |                    |                                                                                                                                          |
 |-------------------|--------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 |**Nome campo**     |**Tipo Campo**      |**Contenuto Campo**                                                                                                                       |
-|**id**             |**Int NOT NULL**    |**Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)**                                        |
-|rxsezione_id       |**Int NOT NULL**    |**Chiave esterna Sezioni**                                                                                                                |
-|lista_preferenze_id|**Int NOT NULL******|**Chiave esterna alla Lista**                                                                                                             |
-|voti_tot_lista**** |**Int******         |**Numero di voti raccolti per la lista**                                                                                                  |
-|**actionlogs_id**  |**Int**             |**Chiave esterna ai Logs.****In sede di nuovo record sarà NULL, popolato poi in automatico quando il record passa da sent = 0 a sent = 1**|
-|**off**            |**Boolean**         |**Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**                  |
-|**timestamp**      |**Timestamp**       |**Timestamp di ultimo aggiornamento dei dati**                                                                                            |
-|**ins_date**       |**Timestamp**       |**Contiene la data di inserimento del record su Divo**                                                                                    |
-|**sent**           |**Int**             |**[0\|1] ****0 nel caso di dato che non è ancora stato inviato al servizio target****1 nel caso di dato già inviato al servizio target**   |
+|**id**             |Int NOT NULL    |Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)                                        |
+|**rxsezione_id**       |Int NOT NULL    |Chiave esterna Sezioni                                                                                                                |
+|**lista_preferenze_id**|Int NOT NULL|Chiave esterna alla Lista                                                                                                             |
+|**voti_tot_lista** |Int        |Numero di voti raccolti per la lista                                                                                                  |
+|**actionlogs_id**  |Int             |Chiave esterna ai Logs. In sede di nuovo record sarà NULL, popolato poi in automatico quando il record passa da sent = 0 a sent = 1|
+|**off**            |Boolean         |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)                  |
+|**timestamp**      |Timestamp       |Timestamp di ultimo aggiornamento dei dati                                                                                            |
+|**ins_date**       |Timestamp       |Contiene la data di inserimento del record su Divo                                                                                    |
+|**sent**           |Int             |[0\|1] 0 nel caso di dato che non è ancora stato inviato al servizio target 1 nel caso di dato già inviato al servizio target   |
 
 
 **Dettagli Tabella: Preferenze raccolte [Nome Tabella: rxpreferenze]**
 |                               |                    |                                                                                                                                          |
 |-------------------------------|--------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 |**Nome campo**                 |**Tipo Campo**      |**Contenuto Campo**                                                                                                                       |
-|**id**                         |**Int NOT NULL**    |**Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)**                                        |
-|rxsezione_id                   |**Int NOT NULL**    |**Chiave esterna delle Sezioni**                                                                                                          |
-|listapreferenze_id             |**Int NOT NULL******|**Chiave esterna delle Lista di Preferenza**                                                                                              |
-|**candidato_secondario_id******|**Int NOT NULL******|**Chiave esterna al candidato che appoggia la lista**                                                                                     |
-|**sent**                       |**Int**             |**[0\|1] ****0 nel caso di dato che non è ancora stato inviato al servizio target****1 nel caso di dato già inviato al servizio target**   |
-|**numero_voti**                |**Int NOT NULL**    |**Numero di preferenze raccolte**                                                                                                         |
-|**actionlogs_id**              |**Int**             |**Chiave esterna ai Logs.****In sede di nuovo record sarà NULL, popolato poi in automatico quando il record passa da sent = 0 a sent = 1**|
-|**off**                        |**Boolean**         |**Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**                  |
-|**timestamp**                  |**Timestamp**       |**Timestamp di ultimo aggiornamento dei dati**                                                                                            |
-|**ins_date**                   |**Timestamp**       |**Contiene la data di inserimento del record su Divo**                                                                                    |
+|**id**                         |Int NOT NULL   |Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)                                        |
+|**rxsezione_id**                   |Int NOT NULL    |Chiave esterna delle Sezioni                                                                                                          |
+|**listapreferenze_id**             |Int NOT NULL|Chiave esterna delle Lista di Preferenza                                                                                              |
+|**candidato_secondario_id**|Int NOT NULL|Chiave esterna al candidato che appoggia la lista                                                                                     |
+|**sent**                       |Int             |[0\|1] 0 nel caso di dato che non è ancora stato inviato al servizio target 1 nel caso di dato già inviato al servizio target   |
+|**numero_voti**                |Int NOT NULL    |Numero di preferenze raccolte                                                                                                         |
+|**actionlogs_id**              |Int             |Chiave esterna ai Logs.In sede di nuovo record sarà NULL, popolato poi in automatico quando il record passa da sent = 0 a sent = 1|
+|**off**                        |Boolean         |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**                  |
+|**timestamp**                  |Timestamp       |Timestamp di ultimo aggiornamento dei dati                                                                                            |
+|**ins_date**                   |Timestamp       |Contiene la data di inserimento del record su Divo                                                                                    |
 
 
 
