@@ -48,10 +48,10 @@ Il sistema mostra i dati relativi ai candidati che appoggiano le liste:
 
 Per caricare il file e necessario selezionarlo tramite la funzionalità Scegli File e successivamente cliccare sul pulsante “Upload CSV e Salva”
 Per ogni candidato vengono esplicitati i seguenti dati:
-*     Nome: Nome del candidato;
-*     Cognome: Cognome del candidato;
-*     IdSource: Id del candidato all’interno del software sorgente
-*     IdSourceLista: Id della lista all’interno del software sorgente
+* Nome: Nome del candidato;
+* Cognome: Cognome del candidato;
+* IdSource: Id del candidato all’interno del software sorgente
+* IdSourceLista: Id della lista all’interno del software sorgente
 
 Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
 * Avere i campi Nome, Cognome, IdSource, IdSourceLista separati dal carattere “;”
@@ -130,24 +130,24 @@ Infatti se tale operazione non è stata eseguita correttamente, le sezioni di ca
   ****
 ![](media/CaricamentiCSV14.png)
 Il report è costituito dai seguenti dati:
-*     Evento: Descrizione evento elettorale
-*     Circoscrizione: Descrizione circoscrizione
-*     Sezione: Numero della sezione
-*     Id Candidato: Id del candidato all’interno del software sorgente
-*     Nome: Nome del candidato
-*     Cognome: Cognome del candidato
-*     Posizione: Posizione del candidato
-*     Voti: Voti ricevuti dal candidato
-*     Timestamp: Data e ora del dato
+* Evento: Descrizione evento elettorale
+* Circoscrizione: Descrizione circoscrizione
+* Sezione: Numero della sezione
+* Id Candidato: Id del candidato all’interno del software sorgente
+* Nome: Nome del candidato
+* Cognome: Cognome del candidato
+* Posizione: Posizione del candidato
+* Voti: Voti ricevuti dal candidato
+* Timestamp: Data e ora del dato
 
 Al fine del corretto inserimento sul DB, il tracciato dello scrutinio del candidato **DEVE**:
 Essere costituito dalle seguenti colonne separate da “;”
-*     Sezione: Numero della sezione
-*     Id Candidato: Id del candidato all’interno del software sorgente
-*     Nome: Nome del candidato (Opzionale)
-*     Cognome: Cognome del candidato
-*     Voti: Voti ricevuti dal candidato
-*     Timestamp: Data e ora del dato
+* Sezione: Numero della sezione
+* Id Candidato: Id del candidato all’interno del software sorgente
+* Nome: Nome del candidato (Opzionale)
+* Cognome: Cognome del candidato
+* Voti: Voti ricevuti dal candidato
+* Timestamp: Data e ora del dato
 Nel caso di informazioni riguardanti i voti nulli il Cognome deve avere i seguenti valori:
 * \_\_BIANCHE\_\_  (schede bianche)
 *  \_\_CONTESTATE\_\_ (schede contestate)
@@ -166,21 +166,21 @@ Nel caso di informazioni riguardanti i voti nulli il Cognome deve avere i seguen
 ****
 ![](media/CaricamentiCSV15.png)
 Il report è costituito dai seguenti dati:
-*     Evento: Descrizione evento elettorale
-*     Circoscrizione: Descrizione circoscrizione
-*     Sezione: Numero della sezione
-*     Id Lista: Id della lista all’interno del software sorgente
-*     Lista Preferenze: Descrizione della lista
-*     Voti: Voti ricevuti dalla lista
-*     Timestamp: Data e ora del dato
+* Evento: Descrizione evento elettorale
+* Circoscrizione: Descrizione circoscrizione
+* Sezione: Numero della sezione
+* Id Lista: Id della lista all’interno del software sorgente
+* Lista Preferenze: Descrizione della lista
+* Voti: Voti ricevuti dalla lista
+* Timestamp: Data e ora del dato
 
 Al fine del corretto inserimento sul DB, il tracciato dello scrutinio delle liste **DEVE**:
 Essere costituito dalle seguenti colonne separate da “;”
-*     Sezione: Numero della sezione
-*     Id Lista: Id della lista all’interno del software sorgente
-*     Lista Preferenze: Descrizione della lista
-*     Voti: Voti ricevuti dalla lista
-*     Timestamp: Data e ora del dato
+* Sezione: Numero della sezione
+* Id Lista: Id della lista all’interno del software sorgente
+* Lista Preferenze: Descrizione della lista
+* Voti: Voti ricevuti dalla lista
+* Timestamp: Data e ora del dato
 
   Nel caso in cui il timestamp non fosse presente, il sistema assegna in automatico il timestamp dell’istante di caricamento.
 
@@ -194,23 +194,23 @@ Essere costituito dalle seguenti colonne separate da “;”
 
   ![](media/CaricamentiCSV16.png)
 Il report è costituito dai seguenti dati:
-*     Evento: Descrizione evento elettorale
-*     Circoscrizione: Descrizione circoscrizione
-*     Sezione: Numero della sezione
-*     Lista Preferenze: Descrizione della lista
-*     Id Candidato: Id del candidato all’interno del software sorgente
-*     Nome: Nome del candidato all’interno del software sorgente
-*     Cognome: Cognome del candidato all’interno del software sorgente
-*     Voti: Voti ricevuti dal candidato
-*     Timestamp: Data e ora del dato
+* Evento: Descrizione evento elettorale
+* Circoscrizione: Descrizione circoscrizione
+* Sezione: Numero della sezione
+* Lista Preferenze: Descrizione della lista
+* Id Candidato: Id del candidato all’interno del software sorgente
+* Nome: Nome del candidato all’interno del software sorgente
+* Cognome: Cognome del candidato all’interno del software sorgente
+* Voti: Voti ricevuti dal candidato
+* Timestamp: Data e ora del dato
 
 Al fine del corretto inserimento sul DB, il tracciato dello scrutinio delle liste **DEVE**:
 Essere costituito dalle seguenti colonne separate da “;”
-*     Sezione: Numero della sezione
-*     Id Lista Preferenze: Id della lista all’interno del software sorgente
-*     Id Candidato: Id del candidato all’interno del software sorgente
-*     Voti: Voti ricevuti dal candidato
-*     Timestamp: Data e ora del dato
+* Sezione: Numero della sezione
+* Id Lista Preferenze: Id della lista all’interno del software sorgente
+* Id Candidato: Id del candidato all’interno del software sorgente
+* Voti: Voti ricevuti dal candidato
+* Timestamp: Data e ora del dato
 
 
   Nel caso in cui il timestamp non fosse presente, il sistema assegna in automatico il timestamp dell’istante di caricamento.
