@@ -51,7 +51,8 @@ Il servizio restituisce l'elenco delle comunicazioni elettorali attivate sul sis
   ![](media/DocumentazioneDIVO11.png)
 
 Dopo aver caricato le informazioni dal sistema regionale è necessario caricare le informazioni attinenti i candidati e le liste, dal sistema utilizzato dall’ente presso le sezioni per la registrazione dei dati dell’elezione. Queste informazioni possono essere caricate sia tramite strumenti che automatizzino il riversamento sulle tabelle di DIVO sia tramite le interfacce create per soddisfare tale esigenza.
-**Proseguiamo con illustrate le i****nterfacce caricamento dati**** indicate a fine del precedente paragrafo.**
+
+Proseguiamo con illustrate le interfacce caricamento dati indicate a fine del precedente paragrafo.
 Cliccando sulla voce del menu “Dati applicativo sorgente” è possibile caricare da interfaccia i dati presenti nel sw dell’Ente.
 
 ![](media/DocumentazioneDIVO8.png)
@@ -62,11 +63,11 @@ Caricamento Candidati principali
 
 ![](media/DocumentazioneDIVO12.png)
 
-Caricamento Liste
+### Caricamento Liste
 
 ![](media/DocumentazioneDIVO13.png)
 
- Caricamento candidati secondari
+### Caricamento candidati secondari
 
 ![](media/DocumentazioneDIVO14.png)
 
@@ -109,7 +110,7 @@ Una volta fatto l’accesso alla sezione di configurazione di seguito riportata 
 
   ![](media/DocumentazioneDIVO23.png)
 
-  Inoltre in fase di invio dei dati, viene verificata la corretta e **completa **configurazione dei dati, senza la quale non sarebbe possibile procedere all’invio degli scrutini.
+  Inoltre in fase di invio dei dati, viene verificata la corretta e **completa** configurazione dei dati, senza la quale non sarebbe possibile procedere all’invio degli scrutini.
 
   ![](media/DocumentazioneDIVO24.png)
 
@@ -132,7 +133,7 @@ Il SERVICE 3.1 - INVIA MODIFICA VOTANTI dà la possibilità di comunicare i dati
 
 Il sistema mette a disposizione due funzionalità: Invia dati solo modificati per inviare le sole affluenze variate e invia tutto per l’invio di tutte le affluenze, si consiglia di usare la seconda funzionalità solamente se è effettivamente necessario.
 ### Scrutini
-Il SERVICE 3.2 - INVIO MODIFICA SCRUTINI permette l’invio relativo alla comunicazione delle preferenze attinenti i candidato presidente e delle liste se presenti, in alternativa il voto delle liste è impostato a 0. L’invio avviene **una sezione alla volta****.**
+Il SERVICE 3.2 - INVIO MODIFICA SCRUTINI permette l’invio relativo alla comunicazione delle preferenze attinenti i candidato presidente e delle liste se presenti, in alternativa il voto delle liste è impostato a 0. L’invio avviene **una sezione alla volta. ** 
 
 ### Preferenze
 Il SERVICE 3.3 - INVIO MODIFICA PREFERENZE permette l’invio relativo ai voti ricevuti dai candidati secondari. L’invio avviene **una sezione alla volta.**
@@ -143,7 +144,7 @@ In qualsiasi momento è possibile avere indicazione sull'avanzamento del percors
 
 ![](media/DocumentazioneDIVO25.png)
 
-Nell’esempio in figura l’evento si trova nello stato ***Config******. Candidati di Preferenza*** vuol dire che sono terminate le operazioni di configurazione e il sistema è pronto per gestire lo stato successivo **POST_AFFLUENCE** che riguarda l’invio e modifica delle affluenze
+Nell’esempio in figura l’evento si trova nello stato **Config. Candidati di Preferenza** vuol dire che sono terminate le operazioni di configurazione e il sistema è pronto per gestire lo stato successivo **POST_AFFLUENCE** che riguarda l’invio e modifica delle affluenze
 
 
 ![](media/DocumentazioneDIVO26.png)
