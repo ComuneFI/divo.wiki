@@ -161,13 +161,13 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 |                       |                |                                                                                                                        |
 |-----------------------|----------------|------------------------------------------------------------------------------------------------------------------------|
 |**Nome campo**         |**Tipo Campo**  |**Contenuto Campo**                                                                                                     |
-|**id**                 |**Int NOT NULL**|**Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)**                      |
-|evento_id              |**Int NOT NULL**|**Chiave esterna Evento**                                                                                               |
-|comunicazione_desc     |**String**      |**Descrizione comunicazione**                                                                                           |
-|comunicazione_codice   |**Int**    |**Codice della comunicazione**                                                                                          |
-|comunicazione_final****|**Boolean**     |**[0\|1] ****0 nel caso in cui l’affluenza sia parziale****1 nel caso in cui si tratti di affluenza finale******         |
-|configurazioni         |**String**      |**Estratto del JSON ricevuto dalla RT con le indicazioni dei dati della comunicazione**                                 |
-|**off**                |**Boolean**     |**Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)**|
+|**id**                 |Int NOT NULL|Identificativo univoco dell&apos;associazione (progressivo di Divo - da popolare con sequence)                      |
+|**evento_id**              |Int NOT NULL|Chiave esterna Evento                                                                                               |
+|**comunicazione_desc**     |String      |Descrizione comunicazione                                                                                           |
+|**comunicazione_codice**   |Int    |Codice della comunicazione                                                                                          |
+|**comunicazione_final**|Boolean     |[0\|1] 0 nel caso in cui l’affluenza sia parziale 1 nel caso in cui si tratti di affluenza finale        |
+|**configurazioni**         |String      |Estratto del JSON ricevuto dalla RT con le indicazioni dei dati della comunicazione                                 |
+|**off**                |Boolean     |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)|
 
 **Dettagli Tabella: Affluenza [Nome tabella: rxvotanti]**
 |                       |                    |                                                                                                                                          |
