@@ -174,11 +174,11 @@ Nel caso di informazioni riguardanti i voti nulli il Cognome deve avere i seguen
 ### Carica Scrutinio Liste
 
 Dalla pagina di caricamento dello scrutinio delle liste è possibile effettuare operazioni di Download e di Upload di file CSV.
-    *     **Download File**
-        *         **Report: File CSV che mostra i dati presenti sul DB**
-        *         **Template: File CSV da utilizzare per successivi caricamenti**
-    *     **Upload File**
-        *         **Template: File CSV compilato per il caricamento**
+* **Download File**
+  * Report: File CSV che mostra i dati presenti sul DB
+  * Template: File CSV da utilizzare per successivi caricamenti
+* **Upload File**
+  * Template: File CSV compilato per il caricamento
 
 ![](media/CaricamentiCSV15.png)
 Il report è costituito dai seguenti dati:
@@ -204,10 +204,10 @@ Essere costituito dalle seguenti colonne separate da “;”
 
 Dalla pagina di caricamento dello scrutinio dei candidati che appoggiano le liste è possibile effettuare operazioni di Download e di Upload di file CSV.
 * **Download File**
-> * **Report: File CSV che mostra i dati presenti sul DB**
-> * **Template: File CSV da utilizzare per successivi caricamenti**
-    *     **Upload File**
-        *         **Template: File CSV compilato per il caricamento**
+  * Report: File CSV che mostra i dati presenti sul DB
+  * Template: File CSV da utilizzare per successivi caricamenti
+* **Upload File**
+  * Template: File CSV compilato per il caricamento
 
   ![](media/CaricamentiCSV16.png)
 Il report è costituito dai seguenti dati:
@@ -244,5 +244,6 @@ In questo caso la data e ora associata all’acquisizione del dato risulta esser
 |------------|---------------------|--------------------------------|
 |**Versione**|**Autore**           |**Contenuto**                   |
 |1.0     |Comune di Firenze|Prima versione del documento|
+|1.1     |Comune di Firenze|2020/07/21 Pronto per condivisione|
 
 
