@@ -1,14 +1,3 @@
-<img src="https://github.com/ComuneFI/divo/wiki/media/logo.png" width="200">
-
-# DIVO
-## Data Integration VOtes
-|||
-|----|----|
-|Titolo documento| Architettura database|
-|Applicazione| DIVO|
-|Data| 2020/06/19|
-|Versione| 1.0|
-|Team| DSI - Direzione Sistemi 
 
 Il seguente documento ha lo scopo di illustrare le tabelle di maggiore interesse per il RIUSO del software.
 **Tabelle configurazione eventi elettorali relativi alla fase pre-elettorale**
