@@ -176,5 +176,5 @@ Cliccando invece direttamente sull’esito della operazione, è possibile accede
 |------------|---------------------|--------------------------------|
 |**Versione**|**Autore**           |**Contenuto**                   |
 |1.0     |Comune di Firenze|Prima versione del documento|
-|1.1     |Comune di Firenze|2020/07/21 Pronto per condivisione|
+|1.1     |Comune di Firenze, R.Vannetti|2020/07/21 Pronto per condivisione|
 
