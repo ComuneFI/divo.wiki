@@ -15,7 +15,7 @@ Dalla schermata è possibile inserire le informazioni riguardanti il candidato p
 
 
 
-**Carica Candidato Presidente**
+### Carica Candidato Presidente 
 
 Il sistema mostra i dati relativi i candidati principali:
 ![](media/CaricamentiCSV4.png)
@@ -32,7 +32,7 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
 
 
 
-**Carica Liste**
+### Carica Liste
 
 Il sistema mostra i dati relativi alle liste:
 ![](media/CaricamentiCSV5.png)
@@ -50,7 +50,7 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
 
 
 
-**Carica Candidati Liste**
+### Carica Candidati Liste
 
 Il sistema mostra i dati relativi ai candidati che appoggiano le liste:
 ![](media/CaricamentiCSV6.png)
@@ -67,7 +67,7 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
 * L’idSource  NON deve ripetersi più di una volta all’interno del file essendo il dato utilizzato per riferire in modo univoco il candidato nei successivi caricamenti
 
 
-**Carica Sezioni**
+### Carica Sezioni
 
 Prima di poter inserire i dati relativi alle affluenze e agli scrutini è necessario inserire le sezioni coinvolte.
 ![](media/CaricamentiCSV7.png)
@@ -95,7 +95,7 @@ Per ogni sezione vengono esplicitati i seguenti dati:
   **Nel caso in cui si rendesse necessario caricare nuovamente le sezioni perché in fase successiva ci si è accorti di un errore, sarà necessario settare nuovamente l’Evento elettorale ripartendo dal RECUPERA INFORMAZIONI DA REGIONE TOSCANA ed eseguire nuovamente TUTTE le successive operazioni di configurazione ed invio.**
 
 
-**Carica Affluenze: REGIONALI – Affluenza**
+### Carica Affluenze: REGIONALI – Affluenza
 
 Dalla pagina di caricamento è possibile vedere i dati presenti, scaricare il tracciato e caricare il file compilato.
 
@@ -126,13 +126,13 @@ A quel punto viene mostrata una maschera per l’inserimento dei dati e il conso
 ![](media/CaricamentiCSV12.png)
 Il caricamento della singola sezione comporta che venga invalidato il pregresso associato alla sezione coinvolta.
 
-**Carica Scrutini**
+### Carica Scrutini
 
 Prima di poter procedere con il caricamento dei relativi scrutini, è necessario aver configurato i dati.
 Infatti se tale operazione non è stata eseguita correttamente, le sezioni di caricamento scrutini risultano disabilitate e viene mostrato un messaggio di avviso.
 ![](media/CaricamentiCSV13.png)
 
-**Carica Scrutinio Candidato Principale**
+### Carica Scrutinio Candidato Principale
 
 Dalla pagina di caricamento dello scrutinio del candidato principale è possibile effettuare operazioni di Download e di Upload di file CSV.
     *     **Download File**
@@ -171,7 +171,7 @@ Nel caso di informazioni riguardanti i voti nulli il Cognome deve avere i seguen
   Nel caso in cui il timestamp non fosse presente, il sistema assegna in automatico il timestamp dell’istante di caricamento.
 
 
-**Carica Scrutinio Liste**
+### Carica Scrutinio Liste
 
 Dalla pagina di caricamento dello scrutinio delle liste è possibile effettuare operazioni di Download e di Upload di file CSV.
     *     **Download File**
@@ -200,12 +200,12 @@ Essere costituito dalle seguenti colonne separate da “;”
 
   Nel caso in cui il timestamp non fosse presente, il sistema assegna in automatico il timestamp dell’istante di caricamento.
 
-**Carica Scrutinio Preferenze di Lista**
+### Carica Scrutinio Preferenze di Lista
 
 Dalla pagina di caricamento dello scrutinio dei candidati che appoggiano le liste è possibile effettuare operazioni di Download e di Upload di file CSV.
-    *     **Download File**
-        *         **Report: File CSV che mostra i dati presenti sul DB**
-        *         **Template: File CSV da utilizzare per successivi caricamenti**
+* **Download File**
+> * **Report: File CSV che mostra i dati presenti sul DB**
+> * **Template: File CSV da utilizzare per successivi caricamenti**
     *     **Upload File**
         *         **Template: File CSV compilato per il caricamento**
 
@@ -232,7 +232,7 @@ Essere costituito dalle seguenti colonne separate da “;”
 
   Nel caso in cui il timestamp non fosse presente, il sistema assegna in automatico il timestamp dell’istante di caricamento.
 
-**Modifica singola sezione**
+### Modifica singola sezione
 
 Nel caso in cui si rendesse necessario inserire un dato tra affluenze e scrutini per una singola sezione è sufficiente, all’interno della relativa sezione di caricamento, selezionare la sezione di interesse e cliccare sulla voce MODIFICA DATI.
 ![](media/CaricamentiCSV17.png)
