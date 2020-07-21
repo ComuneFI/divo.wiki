@@ -51,11 +51,11 @@ Il servizio restituisce l'elenco delle comunicazioni elettorali attivate sul sis
   ![](media/DocumentazioneDIVO9.png)
 
   Nel dettaglio:
-    * CSV Candidato principale
+    CSV Candidato principale
 
   ![](media/DocumentazioneDIVO10.png)
 
-    * CSV Liste e Candidati secondari
+    CSV Liste e Candidati secondari
 
   ![](media/DocumentazioneDIVO11.png)
 
