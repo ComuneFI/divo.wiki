@@ -122,20 +122,20 @@ Una volta fatto l’accesso alla sezione di configurazione di seguito riportata 
   I dati inviati riguardano la comunicazione elettorale attiva.
 Gli invii dovrebbero riguardare i soli dati modificati, pertanto per ogni funzionalità è presente il relativo pulsante di invio selettivo. Nonostante questo viene messa a disposizione dell’utente anche la possibilità di effettuare un invio complessivo o di inviare una singola sezione di interesse.
 Per modificare dati già trasmessi si prevede l'invio tramite nuova richiesta al servizio che procede quindi aggiornando i dati precedentemente ricevuti.
-Alla sezione di invio si accede dalla home page cliccando sulla voce** I****NVIA DATI **presente sotto il rettangolo riguardante “**Invio delle informazioni alla REGIONE TOSCANA”**
+Alla sezione di invio si accede dalla home page cliccando sulla voce **INVIA DATI** presente sotto il rettangolo riguardante “**Invio delle informazioni alla REGIONE TOSCANA”**
 
 La pagina di invio si presenta nel seguente modo:
 
 Cliccando sulle singole voci è possibile accedere alle aree di interesse.
 ### Affluenze
-#### Il SERVICE 3.1 - INVIA MODIFICA VOTANTI dà la possibilità di comunicare i dati di più sezioni
+Il SERVICE 3.1 - INVIA MODIFICA VOTANTI dà la possibilità di comunicare i dati di più sezioni
 
 Il sistema mette a disposizione due funzionalità: Invia dati solo modificati per inviare le sole affluenze variate e invia tutto per l’invio di tutte le affluenze, si consiglia di usare la seconda funzionalità solamente se è effettivamente necessario.
 ### Scrutini
-#### Il SERVICE 3.2 - INVIO MODIFICA SCRUTINI permette l’invio relativo alla comunicazione delle preferenze attinenti i candidato presidente e delle liste se presenti, in alternativa il voto delle liste è impostato a 0. L’invio avviene **una sezione alla volta****.**
+Il SERVICE 3.2 - INVIO MODIFICA SCRUTINI permette l’invio relativo alla comunicazione delle preferenze attinenti i candidato presidente e delle liste se presenti, in alternativa il voto delle liste è impostato a 0. L’invio avviene **una sezione alla volta****.**
 
 ### Preferenze
-#### Il SERVICE 3.3 - INVIO MODIFICA PREFERENZE permette l’invio relativo ai voti ricevuti dai candidati secondari. L’invio avviene **una sezione alla volta.**
+Il SERVICE 3.3 - INVIO MODIFICA PREFERENZE permette l’invio relativo ai voti ricevuti dai candidati secondari. L’invio avviene **una sezione alla volta.**
 
 ### Stati
 In qualsiasi momento è possibile avere indicazione sull'avanzamento del percorso, ed è messa a disposizione una visualizzazione grafica che ne semplifica la visualizzazione in forma di timeline.
@@ -175,4 +175,5 @@ Cliccando invece direttamente sull’esito della operazione, è possibile accede
 |------------|---------------------|--------------------------------|
 |**Versione**|**Autore**           |**Contenuto**                   |
 |1.0     |Comune di Firenze|Prima versione del documento|
+|1.1     |Comune di Firenze|2020/07/21 Pronto per condivisione|
 
