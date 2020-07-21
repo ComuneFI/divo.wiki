@@ -15,6 +15,7 @@ Dalla schermata è possibile inserire le informazioni riguardanti il candidato p
 
 
 **Carica Candidato Presidente**
+
 Il sistema mostra i dati relativi i candidati principali:
 ![](media/CaricamentiCSV4.png)
 Per caricare il file e necessario selezionarlo tramite la funzionalità Scegli File e successivamente cliccare sul pulsante “Upload CSV e Salva”
@@ -30,6 +31,7 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
 
 
 **Carica Liste**
+
 Il sistema mostra i dati relativi alle liste:
 ![](media/CaricamentiCSV5.png)
 
@@ -47,6 +49,7 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
 
 
 **Carica Candidati Liste**
+
 Il sistema mostra i dati relativi ai candidati che appoggiano le liste:
 ****
 ![](media/CaricamentiCSV6.png)
@@ -64,6 +67,7 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
 
 
 **Carica Sezioni**
+
 Prima di poter inserire i dati relativi alle affluenze e agli scrutini è necessario inserire le sezioni coinvolte.
 ![](media/CaricamentiCSV7.png)
 Per caricare il file e necessario selezionarlo tramite la funzionalità Scegli File e successivamente cliccare sul pulsante “Upload CSV e Salva”
