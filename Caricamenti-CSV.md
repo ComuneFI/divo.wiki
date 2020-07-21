@@ -30,9 +30,9 @@ Il sistema mostra i dati relativi alle liste:
 
 Per caricare il file e necessario selezionarlo tramite la funzionalità Scegli File e successivamente cliccare sul pulsante “Upload CSV e Salva”
 Per ogni lista vengono esplicitati i seguenti dati:
-*     ListaDesc: Descrizione della lista (es. POPOLO TOSCANO);
-*     NomeCand: Cognome del candidato presidente della lista;
-*     IdSource: Id della lista all’interno del software sorgente
+* ListaDesc: Descrizione della lista (es. POPOLO TOSCANO);
+* NomeCand: Cognome del candidato presidente della lista;
+* IdSource: Id della lista all’interno del software sorgente
 
 Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
 * Avere i campi ListaDesc, NomeCand, IdSource separati dal carattere “;”
@@ -225,6 +225,6 @@ In questo caso la data e ora associata all’acquisizione del dato risulta esser
 |            |                     |                                |
 |------------|---------------------|--------------------------------|
 |**Versione**|**Autore**           |**Contenuto**                   |
-|**1.0**     |**Comune di Firenze**|**Prima versione del documento**|
+|1.0     |Comune di Firenze|Prima versione del documento|
 
 
