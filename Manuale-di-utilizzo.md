@@ -12,10 +12,13 @@
 
 ### Accesso al sistema
 ![](media/DocumentazioneDIVO1.png)
+
 Una volta effettuato l’accesso al sistema, la pagina iniziale permette l’accesso agli step necessari per la corretta gestione del flusso di lavoro
 ![](media/DocumentazioneDIVO2.png)
+
 ### Step1. Recupero dati da Regione Toscana
 ![](media/DocumentazioneDIVO3.png)
+
 Il primo step consiste nel caricamento delle informazioni fornite da Regione Toscana mediante cooperazione applicativa attinenti all’elezione.
 Per poter recuperare i dati è sufficiente accedere ai due servizi di recupero tramite l’apposito bottone e successivamente cliccare su Scarica dati.
 Una volta scaricati i dati, questi restano disponibili per consultazione.
