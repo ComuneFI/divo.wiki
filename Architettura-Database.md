@@ -42,7 +42,7 @@ Gli Eventi sono registrati sul sistema nelle seguenti tabelle:
 |----------------------|----------------|----------------------------------------------------------------------------------------------------------------------------|
 |**Nome campo**        |**Tipo Campo**  |**Contenuto Campo**                                                                                                         |
 |**id**                |**Int NOT NULL**|**Identificativo univoco dell’Evento (progressivo di Divo - da popolare con sequence)**                                     |
-|**codice_evento**     |**String**      |**Codice dell’evento **                                                                                                     |
+|**codice_evento**     |**String**      |**Codice dell’evento**                                                                                                     |
 |**data_evento**       |**Datetime**    |**Data dell’evento**                                                                                                        |
 |**evento**            |**String**      |**Descrizione breve dell’evento**                                                                                           |
 |**descrizione_evento**|**String**      |**Descrizione dell’evento**                                                                                                 |
