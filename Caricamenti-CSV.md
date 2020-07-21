@@ -14,6 +14,7 @@ Dalla schermata è possibile inserire le informazioni riguardanti il candidato p
 **Ove prevista la colonna Timestamp inserire la data e ora del dato, il valore del Timestamp viene utilizzato per discriminare i dati variati rispetto all’ultimo invio. Se il dato non viene specificato il sistema assegna in automatico la data e ora di caricamento dei dati.**
 
 
+
 **Carica Candidato Presidente**
 
 Il sistema mostra i dati relativi i candidati principali:
@@ -27,6 +28,7 @@ Per ogni candidato vengono esplicitati i seguenti dati:
 Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
 * Avere i campi Nome, Cognome, IdSource separati dal carattere “;”
 * L’idSource  NON deve ripetersi più di una volta all’interno del file essendo il dato utilizzato per riferire in modo univoco il candidato presidente nei successivi caricamenti
+
 
 
 
@@ -51,7 +53,6 @@ Al fine del corretto inserimento sul DB, il tracciato delle sezioni **DEVE**:
 **Carica Candidati Liste**
 
 Il sistema mostra i dati relativi ai candidati che appoggiano le liste:
-****
 ![](media/CaricamentiCSV6.png)
 
 Per caricare il file e necessario selezionarlo tramite la funzionalità Scegli File e successivamente cliccare sul pulsante “Upload CSV e Salva”
@@ -225,6 +226,7 @@ Essere costituito dalle seguenti colonne separate da “;”
   Nel caso in cui il timestamp non fosse presente, il sistema assegna in automatico il timestamp dell’istante di caricamento.
 
 **Modifica singola sezione**
+
 Nel caso in cui si rendesse necessario inserire un dato tra affluenze e scrutini per una singola sezione è sufficiente, all’interno della relativa sezione di caricamento, selezionare la sezione di interesse e cliccare sulla voce MODIFICA DATI.
 ![](media/CaricamentiCSV17.png)
 Inserire i dati da inserire e/o aggiornare e cliccare su Salva. I dati deselezionati o vuoti non vengono salvati.
