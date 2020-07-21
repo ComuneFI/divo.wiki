@@ -18,9 +18,10 @@ Tutti i template sono disponibili nelle rispettive sezioni della funzionalità *
 |**Scrutinio Liste******               |Sezione;Id Lista;Voti;Timestamp******                                |    * ***Sezione: numero della sezione ***    * ***Id Lista: identificativo della lista all’interno del software sorgente***  ******                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |***Invalida tutti voti associati alle liste per la lista di sezioni presenti nel file*********                                                                                 |
 |**Scrutinio Preferenze di lista****** |Sezione;Id Lista Preferenze;Id Candidato;Voti;Timestamp              |    * ***Sezione: numero della sezione ***    * ***Id Lista Preferenze: identificativo della lista all’interno del software sorgente***    * ***Id Candidato: ***identificativo del candidato all’interno del software sorgente                                                                                                                                                                                                                                                                                                                                                                                       |***Invalida tutti voti associati ai candidati che appoggiano le liste dell’evento selezionato*********                                                                         |
 
-#### Versioni del Documento
+#### Versioni della Pagina
 |            |                     |                                |
 |------------|---------------------|--------------------------------|
 |**Versione**|**Autore**           |**Contenuto**                   |
-|**1.0**     |**Comune di Firenze**|**Prima versione del documento**|
+|1.0     |Comune di Firenze|Prima versione del documento|
+
 
