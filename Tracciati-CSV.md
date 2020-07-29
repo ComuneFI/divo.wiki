@@ -24,11 +24,11 @@ Tutti i template sono disponibili nelle rispettive sezioni della funzionalità *
 
 #### Ordinamento nei file template di caricamento ( Candidati, Liste e Preferenze )
  <ul><li> Candidati (file template_candidati.csv) : I dati sono ordinati per numero di sezione e posizione del candidato.
-La posizione del candidato vene fornita dal servizio SERVICE 2.2 - RECUPERA LISTE E CANDIDATI) </li>
+La posizione del candidato vene fornita dal servizio SERVICE 2.2 - RECUPERA LISTE E CANDIDATI </li>
 <li>
-Liste (file template_liste.csv) : I dati sono ordinati per numero di sezione e posizione della lista. La posizione della lista vene fornita dal servizio SERVICE 2.2 - RECUPERA LISTE E CANDIDATI) 
+Liste (file template_liste.csv) : I dati sono ordinati per numero di sezione e posizione della lista. La posizione della lista vene fornita dal servizio SERVICE 2.2 - RECUPERA LISTE E CANDIDATI 
 </li>
-<li>Preferenze (file template_preferenze.csv) I dati sono ordinati per numero di sezione, posizione della lista e posizione del candidato che appoggia la lista. Le posizioni della lista e dei candidati che appoggiano la lista vene fornita dal servizio SERVICE 2.2 - RECUPERA LISTE E CANDIDATI) 
+<li>Preferenze (file template_preferenze.csv) I dati sono ordinati per numero di sezione, posizione della lista e posizione del candidato che appoggia la lista. Le posizioni della lista e dei candidati che appoggiano la lista vene fornita dal servizio SERVICE 2.2 - RECUPERA LISTE E CANDIDATI 
 </li></ul>
 
 #### Versioni della Pagina
