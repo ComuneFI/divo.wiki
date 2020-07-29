@@ -22,6 +22,15 @@ Tutti i template sono disponibili nelle rispettive sezioni della funzionalità *
 |**Scrutinio Liste**               |Sezione;Id Lista;Voti;Timestamp                                |    <ul><li> Sezione: numero della sezione    </li><li> Id Lista: identificativo della lista all’interno del software sorgente </li></ul>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |Invalida tutti voti associati alle liste per la lista di sezioni presenti nel file                                                                                 |
 |**Scrutinio Preferenze di lista** |Sezione;Id Lista Preferenze;Id Candidato;Voti;Timestamp              | <ul><li> Sezione: numero della sezione    </li><li> Id Lista Preferenze: identificativo della lista all’interno del software sorgente </li><li> Id Candidato: identificativo del candidato all’interno del software sorgente </li></ul>                                                                                                                                                                                                                                                                                                                                                                                       |Invalida tutti voti associati ai candidati che appoggiano le liste dell’evento selezionato                                                                        |
 
+#### Ordinamento nei file Template Candidati, Liste e Preferenze
+ <ul><li> Candidati (file template_candidati.csv) : I dati sono ordinati per numero di sezione e posizione del candidato.
+La posizione del candidato vene fornita dal servizio SERVICE 2.2 - RECUPERA LISTE E CANDIDATI) </li>
+<li>
+Liste (file template_liste.csv) : I dati sono ordinati per numero di sezione e posizione della lista. La posizione della lista vene fornita dal servizio SERVICE 2.2 - RECUPERA LISTE E CANDIDATI) 
+</li>
+<li>Preferenze (file template_preferenze.csv) I dati sono ordinati per numero di sezione, posizione della lista e posizione del candidato che appoggia la lista. Le posizioni della lista e dei candidati che appoggiano la lista vene fornita dal servizio SERVICE 2.2 - RECUPERA LISTE E CANDIDATI) 
+</li></ul>
+
 #### Versioni della Pagina
 |            |                     |                                |
 |------------|---------------------|--------------------------------|
