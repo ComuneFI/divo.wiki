@@ -37,5 +37,5 @@ Liste (file template_liste.csv) : I dati sono ordinati per numero di sezione e p
 |**Versione**|**Autore**           |**Contenuto**                   |
 |1.0     |Comune di Firenze|Prima versione del documento|
 |1.1     |Comune di Firenze|2020/07/20, Versione condivisibile|
-|1.3     |Comune di Firenze|2020/07/29, Ordinamento all'interno dei file template|
+|1.2     |Comune di Firenze|2020/07/29, Ordinamento all'interno dei file template|
 
