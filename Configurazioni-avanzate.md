@@ -17,3 +17,9 @@ E' possibile modificare tale numero, agendo con i seguenti passi.
 * PROXY*: contengono le informazioni relative ad un proxy nel caso che l’applicativo venga distribuito dietro al proxy stesso 
 * SYSTEM_DEST=Nominativo del sistema/ente destinazione (è una label che viene utilizzata all’interno del sw, ad esempio ‘REGIONE TOSCANA’) 
 * SYSTEM_SOURCE= Nominativo del sistema/fonte dati sorgente (è una label che viene utilizzata all’interno del sw) 
+
+#### Versioni della Pagina
+|            |                     |                                |
+|------------|---------------------|--------------------------------|
+|**Versione**|**Autore**           |**Contenuto**                   |
+|1.0     |Comune di Firenze|2020/08/04, Prima versione del documento|
