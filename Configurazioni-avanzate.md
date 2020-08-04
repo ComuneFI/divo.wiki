@@ -5,7 +5,9 @@ Di default con le configurazioni di environment (.env.local file) e database (ta
 E' possibile modificare tale numero, agendo con i seguenti passi.
 1. RT_AFF_STATES: contiene la lista degli stati che può assumere una comunicazione o un evento in seguito all’invio delle affluenze di una certa comunicazione (da modificare solamente se cambiano le configurazioni); nel nostro caso possiamo modificarne il contenuto aggiungendo allo stato READY (che è lo stato di partenza delle sezioni) tutti gli stati seguenti che le sezioni assumeranno durante l'invio delle affluenze (deve essere inserito il codice dello stato, come ad esempio POST_AFFLUENZE_N; **attenzione, assicurarsi che il codice attribuito sia univoco a livello di tabella states**)
 2. Aggiornare la tabella STATES, togliendo gli stati non più necessari (POST_AFFLUENZE_1, ..., POST_AFFLUENZE_3) ed aggiungendo i nuovi stati di interesse (ad esempio POST_AFFLUENZE_N)
+
 ![](media/advanced-conf/states.png) 
+
 3. Aggiornare la tabella STATESXGRANT andando ad inserire i legami stato-stato ed abilitarli in modo che dallo stato READY si vada sul primo dei nuovi stati delle affluenze, e così anche per i nuovi stati, fino a collegare l'ultimo stato con il primo stato successivo (POST_POLL). I legami sono validi quando il campo `enabled` è impostato a TRUE.
 
 ## Altre configurazioni di Environment (.env.local)
