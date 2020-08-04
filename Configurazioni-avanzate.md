@@ -10,6 +10,9 @@ E' possibile modificare tale numero, agendo con i seguenti passi.
 
 3. Aggiornare la tabella STATESXGRANT andando ad inserire i legami stato-stato ed abilitarli in modo che dallo stato READY si vada sul primo dei nuovi stati delle affluenze, e così anche per i nuovi stati, fino a collegare l'ultimo stato con il primo stato successivo (POST_POLL). I legami sono validi quando il campo `enabled` è impostato a TRUE.
 
+![](media/statesxgrant1.png) 
+![](media/statesxgrant2.png) 
+
 ## Altre configurazioni di Environment (.env.local)
 * DATABASE_URL: da popolare con stringa di connessione pgsql 
 * BICORE_SCHEMA: da modificare se lo schema del database è diverso dal default 
