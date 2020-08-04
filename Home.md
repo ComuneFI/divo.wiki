@@ -8,3 +8,4 @@ Durante l'evento elettorale l'operatore viene guidato nell'avanzare delle attivi
 - [Tracciati CSV](./Tracciati-CSV)
 - [Caricamenti CSV](./Caricamenti-CSV)
 - [Manuale di utilizzo](./Manuale-di-utilizzo)
+- [Configurazioni avanzate](./Configurazioni-avanzate)
