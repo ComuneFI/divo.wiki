@@ -261,10 +261,10 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 | **numero_schede_bianche**           |Int     |Numero schede bianche                                                                                                             |
 |**numero_schede_nulle**     |Int         |Numero schede nulle                                                                                                               |
 |**numero_schede_contestate**         |Int         |Numero schede contestate                                                                                                          |
-|**tot_voti_dicui_solo_candidato**|Int         |Numero voti al solo candidato presidente                                                                                              |
-|**voti_nulli_liste**                 |Int         |Numero voti nulli delle liste                                                                                                         |
-|**voti_nulli_coalizioni**            |Int         |Numero voti nulli colazioni                                                                                                      |
-|**voti_contestati_liste**            |Int         |Numero voti contestati liste                                                                                                          |
+|**tot_voti_dicui_solo_candidato**|Int         |Numero voti al solo candidato presidente (x)                                                                                              |
+|**voti_nulli_liste**                 |Int         |Numero voti nulli delle liste (x)                                                                                                         |
+|**voti_nulli_coalizioni**            |Int         |Numero voti nulli colazioni  (x)                                                                                                    |
+|**voti_contestati_liste**            |Int         |Numero voti contestati liste (x)                                                                                                         |
 |**off**                          |Boolean     |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)                  |
 |**timestamp**                    |Timestamp   |Timestamp di ultimo aggiornamento dei dati                                                                                            |
 |**sent**                         |Int        |[0\|1] 0 nel caso di dato che non è ancora stato inviato al servizio target 1 nel caso di dato già inviato al servizio target   |
