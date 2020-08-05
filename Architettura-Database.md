@@ -211,7 +211,7 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 |**rxsezione_id**             |Int NOT NULL    |Chiave esterna Sezioni                                                                                                                |
 |**candidato_principale_id**  |Int NOT NULL|Chiave esterna al Candidato Principale                                                                                                |
 |**voti_totale_candidato**|Int        |Numero di voti raccolti                                                                                                               |
-|**voti_dicui_solo_candidato**|Int             |Numero di voti raccolti per il solo candidato (x solo se configurazione voti di cui = 1)                                                                                        |
+|**voti_dicui_solo_candidato**|Int             |Numero di voti raccolti per il solo candidato _(campo presente sul database, ed inviato verso i servizi target solamente se la configurazione gestioneVotiDiCui è uguale ad 1)_                                                                                        |
 |**actionlogs_id**        |Int             |Chiave esterna ai Logs.In sede di nuovo record sarà NULL, popolato poi in automatico quando il record passa da sent = 0 a sent = 1|
 |**off**                  |Boolean         |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)                  |
 |**timestamp**            |Timestamp       |Timestamp di ultimo aggiornamento dei dati                                                                                           |
@@ -261,10 +261,10 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 | **numero_schede_bianche**           |Int     |Numero schede bianche                                                                                                             |
 |**numero_schede_nulle**     |Int         |Numero schede nulle                                                                                                               |
 |**numero_schede_contestate**         |Int         |Numero schede contestate                                                                                                          |
-|**tot_voti_dicui_solo_candidato**|Int         |Numero voti al solo candidato presidente (x)                                                                                              |
-|**voti_nulli_liste**                 |Int         |Numero voti nulli delle liste (x)                                                                                                         |
-|**voti_nulli_coalizioni**            |Int         |Numero voti nulli colazioni  (x)                                                                                                    |
-|**voti_contestati_liste**            |Int         |Numero voti contestati liste (x)                                                                                                         |
+|**tot_voti_dicui_solo_candidato**|Int         |Numero voti al solo candidato presidente _(campo presente sul database ma non ancora gestito)_                                                                                              |
+|**voti_nulli_liste**                 |Int         |Numero voti nulli delle liste _(campo presente sul database ma non ancora gestito)_                                                                                                         |
+|**voti_nulli_coalizioni**            |Int         |Numero voti nulli colazioni  _(campo presente sul database ma non ancora gestito)_                                                                                                    |
+|**voti_contestati_liste**            |Int         |Numero voti contestati liste _(campo presente sul database ma non ancora gestito)_                                                                                                         |
 |**off**                          |Boolean     |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)                  |
 |**timestamp**                    |Timestamp   |Timestamp di ultimo aggiornamento dei dati                                                                                            |
 |**sent**                         |Int        |[0\|1] 0 nel caso di dato che non è ancora stato inviato al servizio target 1 nel caso di dato già inviato al servizio target   |
