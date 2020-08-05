@@ -282,3 +282,5 @@ In ogni tabella è presente un campo aggiuntivo denominato discr, che attende un
 |------------|---------------------|--------------------------------|
 |**Versione**|**Autore**           |**Contenuto**                   |
 |1.0     |Comune di Firenze|Prima versione del documento|
+|1.1     |Comune di Firenze|Aggiornamento campi non ancora gestiti|
+
