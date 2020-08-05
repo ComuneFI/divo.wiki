@@ -211,7 +211,7 @@ Agli Eventi elettorali sono associate le circoscrizioni coinvolte le quali a lor
 |**rxsezione_id**             |Int NOT NULL    |Chiave esterna Sezioni                                                                                                                |
 |**candidato_principale_id**  |Int NOT NULL|Chiave esterna al Candidato Principale                                                                                                |
 |**voti_totale_candidato**|Int        |Numero di voti raccolti                                                                                                               |
-|**voti_dicui_solo_candidato**|Int             |Numero di voti raccolti per il solo candidato                                                                                         |
+|**voti_dicui_solo_candidato**|Int             |Numero di voti raccolti per il solo candidato (x solo se configurazione voti di cui = 1)                                                                                        |
 |**actionlogs_id**        |Int             |Chiave esterna ai Logs.In sede di nuovo record sarà NULL, popolato poi in automatico quando il record passa da sent = 0 a sent = 1|
 |**off**                  |Boolean         |Booleano che identifica se il record è valido (off è false) o è stato sostituito con un dato aggiornato (off è true)                  |
 |**timestamp**            |Timestamp       |Timestamp di ultimo aggiornamento dei dati                                                                                           |
