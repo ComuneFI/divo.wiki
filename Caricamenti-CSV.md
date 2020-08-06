@@ -196,7 +196,7 @@ Essere costituito dalle seguenti colonne separate da “;”
 * Lista Preferenze: Descrizione della lista
 * Voti: Voti ricevuti dalla lista
 * Timestamp: Data e ora del dato
-Nel caso di informazioni riguardanti i voti nulli il Cognome deve avere i seguenti valori:
+Nel caso di informazioni riguardanti i voti nulli e i voti del solo presidente, la descrizione della lista deve avere i seguenti valori:
 * \_\_BIANCHE\_\_  (schede bianche)
 *  \_\_CONTESTATE\_\_ (schede contestate)
 *  \_\_NULLE\_\_  (schede nulle)
