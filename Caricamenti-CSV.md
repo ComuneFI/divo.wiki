@@ -196,7 +196,7 @@ Essere costituito dalle seguenti colonne separate da “;”
 * Lista Preferenze: Descrizione della lista
 * Voti: Voti ricevuti dalla lista
 * Timestamp: Data e ora del dato
-Nel caso di informazioni riguardanti i voti nulli e i voti del solo presidente, la descrizione della lista deve avere i seguenti valori:
+Nel caso di informazioni riguardanti i voti nulli e i voti del solo presidente, la descrizione della lista (Lista Preferenze) deve avere i seguenti valori:
 * \_\_BIANCHE\_\_  (schede bianche)
 *  \_\_CONTESTATE\_\_ (schede contestate)
 *  \_\_NULLE\_\_  (schede nulle)
@@ -249,5 +249,5 @@ In questo caso la data e ora associata all’acquisizione del dato risulta esser
 |**Versione**|**Autore**           |**Contenuto**                   |
 |1.0     |Comune di Firenze|Prima versione del documento|
 |1.1     |Comune di Firenze|2020/07/21 Pronto per condivisione|
-
+|1.2     |Comune di Firenze|2020/08/06 Aggiunta \_\_VALIDI\_PRESIDENTE\_\_ |
 
