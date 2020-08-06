@@ -196,7 +196,11 @@ Essere costituito dalle seguenti colonne separate da “;”
 * Lista Preferenze: Descrizione della lista
 * Voti: Voti ricevuti dalla lista
 * Timestamp: Data e ora del dato
-
+Nel caso di informazioni riguardanti i voti nulli il Cognome deve avere i seguenti valori:
+* \_\_BIANCHE\_\_  (schede bianche)
+*  \_\_CONTESTATE\_\_ (schede contestate)
+*  \_\_NULLE\_\_  (schede nulle)
+*  \_\_VALIDI\_PRESIDENTE\_\_  (voti al solo presidente)
   Nel caso in cui il timestamp non fosse presente, il sistema assegna in automatico il timestamp dell’istante di caricamento.
 
 ### Carica Scrutinio Preferenze di Lista
