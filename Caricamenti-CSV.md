@@ -201,6 +201,7 @@ Nel caso di informazioni riguardanti i voti nulli il Cognome deve avere i seguen
 *  \_\_CONTESTATE\_\_ (schede contestate)
 *  \_\_NULLE\_\_  (schede nulle)
 *  \_\_VALIDI\_PRESIDENTE\_\_  (voti al solo presidente)
+
   Nel caso in cui il timestamp non fosse presente, il sistema assegna in automatico il timestamp dell’istante di caricamento.
 
 ### Carica Scrutinio Preferenze di Lista
